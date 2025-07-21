@@ -1,0 +1,98 @@
+{
+	// Place your clones workspace snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and 
+	// description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope 
+	// is left empty or omitted, the snippet gets applied to all languages. The prefix is what is 
+	// used to trigger the snippet and the body will be expanded and inserted. Possible variables are: 
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. 
+	// Placeholders with the same ids are connected.
+	"New file": {
+		"scope": "typescriptreact",
+		"prefix": "new-file",
+		"body": [
+			"import { FC, memo } from 'react';",
+			"",
+			"type $1Props = {",
+			"",
+			"};",
+			"",
+			"export const $1: FC<$1Props> = memo(function $1({}) {",
+			"return (",
+			"<div className=\"\">",
+			"",
+			"</div>",
+			");",
+			"});"
+		],
+		"description": "New TypeScript React file"
+	},
+	"New component": {
+		"scope": "typescriptreact",
+		"prefix": "new-component",
+		"body": [
+			"type $1Props = {",
+			"",
+			"};",
+			"",
+			"export const $1: FC<$1Props> = memo(function $1({}) {",
+			"return (",
+			"<div className=\"\">",
+			"",
+			"</div>",
+			");",
+			"});"
+		],
+		"description": "New TypeScript React component"
+	},
+
+	"Block comment": {
+		"scope": "typescript,typescriptreact,javascript,javascriptreact",
+		"prefix": "block-comment",
+		"body": [
+			"/*",
+			" * $0",
+			" */"
+		],
+		"description": "New block comment"
+	},
+
+	"Header 1 comment": {
+		"scope": "typescript,typescriptreact,javascript,javascriptreact",
+		"prefix": "h1",
+		"body": [
+			"// ****************************************************************",
+			"// # $0",
+			"// ****************************************************************"
+		],
+		"description": "Header 1 comment"
+	},
+	"Header 2 comment": {
+		"scope": "typescript,typescriptreact,javascript,javascriptreact",
+		"prefix": "h2",
+		"body": [
+			"// ================================================================",
+			"// ## $0",
+			"// ================================================================"
+		],
+		"description": "Header 2 comment"
+	},
+	"Header 3 comment": {
+		"scope": "typescript,typescriptreact,javascript,javascriptreact",
+		"prefix": "h3",
+		"body": [
+			"// ────────────────────────────────────────────────────────────────",
+			"// ### $0",
+			"// ────────────────────────────────────────────────────────────────"
+		],
+		"description": "Header 3 comment"
+	},
+	"Header 4 comment": {
+		"scope": "typescript,typescriptreact,javascript,javascriptreact",
+		"prefix": "h4",
+		"body": [
+			"// ----------------------------------------------------------------",
+			"// #### $0",
+			"// ----------------------------------------------------------------"
+		],
+		"description": "Header 4 comment"
+	},
+}

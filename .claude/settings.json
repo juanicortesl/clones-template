@@ -1,0 +1,22 @@
+{
+  "model": "opus",
+
+  "permissions": {
+    "allow": [
+      "Edit",
+      "MultiEdit",
+      "NotebookEdit",
+      "WebFetch",
+      "WebSearch",
+      "Write",
+
+      "Bash(mkdir:*)",
+
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs"
+    ]
+  },
+
+  "enabledMcpjsonServers": ["context7"],
+  "enableAllProjectMcpServers": true
+}
