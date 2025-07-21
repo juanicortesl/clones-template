@@ -40,7 +40,7 @@ Using a generic React app as an example:
 
 ### Claude Code
 
-- Use Claude 4 Opus. Use an API key from our `Matrices-Anthropic` organization, which is loaded with free credits.
+- Use Claude 4 Opus. We will reimburse the highest tier Claude Max plan. Talk to Leslie for details.
 
 - To trigger extended thinking (reasoning tokens), Claude Code uses simple string matching to look for key phrases in the prompt (LOL).
   These specific phrases are mapped directly to increasing levels of thinking budget in the system: "think" < "think hard" < "think harder" < "ultrathink".
@@ -52,7 +52,7 @@ Using a generic React app as an example:
 
 ### Cursor
 
-- Use Claude 4 Opus in MAX mode as the default code spitter outer. Use an API key from our `Matrices-Anthropic` organization, which is loaded with free credits.
+- Use Claude 4 Opus in MAX mode as the default code spitter outer. We will reimburse the highest tier Cursor plan. Talk to Leslie for details.
   - Claude 4 Opus is specifically recommended by Cursor as the best agentic coding LLM.
   - In non-MAX mode, Cursor is significantly gimped because it aggressively summarizes context to save Cursor money.
     Non-MAX mode also limits the amount of tool calls the agent can execute in a single request.
