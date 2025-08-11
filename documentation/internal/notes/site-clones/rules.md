@@ -1,5 +1,14 @@
 # Site Cloning Rules
 
+## Goal
+
+To emulate as much of the behavior of the real site as possible as perceived by [a computer use agent](agent-interactions.md).
+While implementing the core logic flows is often necessary, you are encouraged to simplify the implementation details as much as possible.
+
+We are also mocking public APIs (the same that developers would have access to IRL). These API mocks read and write the same state as the UI. The agent should have the choice of how to complete a particular task, including writing a script and hitting the API.
+
+---
+
 ## Initial Steps
 
 1. Explore the original app thoroughly. Consider which core features would need to be implemented to enable the most agent tasks per unit of effort.
@@ -15,17 +24,12 @@
 - The entire app state must be a single client-side Zustand store. This excludes ephemeral component state, which can remain as simple `useState`s.
   Any state which may need to be graded MUST be in the Zustand store.
 
-- If there is a public API schema available, duplicate it as much as possible.
-  We will soon begin shipping API layers for agents to interact with along with their respective web app environments.
-  We want to make the API inputs/outputs match the real thing as much as possible.
-  Note that we are not developing API layers yet, but the web app clone data schema should mirror the real API schema as a future-proofing thing.
+- If available, the public API schema is an extremely valuable resource to study.
+  The official data types hold a lot of clues for how features are actually implemented under the hood.
+  - In some cases, you can simply store the data in the Zustand store with the exact shapes in the public API schema, which would eliminate the need for a translation step when implementing the mock API.
+    WARNING: This is not necessarily the best thing to do, as the API types may not be a good fit for implementation. Use your best judgment.
   - The [Context7](https://github.com/upstash/context7) MCP server is very useful for vibin' the API docs into state schema code.
     Both Claude Code and Cursor should already be configured to use Context7 via the `mcp.json` files.
-
-- If there is NOT a public API schema available, favor simplicity over closeness to the real app's schema.
-  Blindly copying the real app's schema will result in a ton of bloat, as we are only cloning subsets of the app.
-  This is a guideline and not a hard rule; it must be balanced with potential future expansions of the clone's scope.
-  It may be worth to introduce a bit of complexity which makes adding important new features later on significantly easier.
 
 ### Operations
 
@@ -43,9 +47,6 @@ Operations are functions which mutate the Zustand store.
 ## UI
 
 - Unimplemented features must be completely absent from the UI. Non-working UI elements may cause the agent to mistakenly learn that they do not work.
-
-- Try to make the UI look close to the original, but avoid using real logos and other things which may be considered intellectual property.
-  Our initial clones (`gmail`) used real logos; we may have to swap them out to avoid legal issues.
 
 - Closely replicating workflow interactions (click/navigation sequences, etc.) is a MUST.
 
@@ -86,5 +87,5 @@ Relatively clean code is necessary to avoid a large ramp-up time every time this
 
 - Look at the `gmail` clone as a reference for what is acceptable code quality. It ain't the best, but it's good enough.
 
-- Validate regularly (`npm run validate`) to ensure you're not pushing type/lint errors.
+- Validate regularly (`npm run validate`) to ensure you're not breaking tests and/or pushing type/lint errors.
   - We'll add CI to enforce this in the future.
