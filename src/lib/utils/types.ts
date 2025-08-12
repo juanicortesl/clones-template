@@ -87,9 +87,16 @@ export function assertUnreachable(errMsg = `Unreachable code`): never {
 export function isNotNullish<T>(value: T | null | undefined): value is T {
   return value != null;
 }
-export function nn<T>(value: Nullable<T>): NonNullable<T> {
+
+export function nn<T>(value: Nullable<T>, label = `Value`): NonNullable<T> {
   if (value == null) {
-    throw new Error("Value is nullish");
+    throw new Error(`${label} is nullish: ${value}`);
+  }
+  return value;
+}
+export function nf<T>(value: Nullable<T>, label = `Value`): NonNullable<T> {
+  if (!value) {
+    throw new Error(`${label} is falsy: ${value}`);
   }
   return value;
 }

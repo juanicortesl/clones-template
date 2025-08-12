@@ -1,6 +1,8 @@
 import { StatusCodes } from "http-status-codes";
 import type { MiddlewareConfig, NextRequest } from "next/server";
 import { NextResponse } from "next/server";
+import { nf } from "./lib/utils/types";
+import { SITES } from "./lib/config";
 
 export const config: MiddlewareConfig = {
   matcher: [
@@ -37,15 +39,14 @@ function getSubdomain(host: string | null): string | null {
     return null;
   }
 
-  const hostWithoutPort = host.split(":")[0]!;
-  const parts = hostWithoutPort.split(".");
+  const hostWithoutPort = nf(host.split(":")[0]);
+  const firstPart = nf(hostWithoutPort.split(".")[0]);
 
-  const hasSubdomain = parts.length > 2;
-  if (!hasSubdomain) {
-    return null;
+  if (SITES.includes(firstPart)) {
+    return firstPart;
   }
 
-  return parts[0]!;
+  return null;
 }
 
 // Helper function to add CORS headers to a response
