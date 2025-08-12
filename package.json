@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "build": "next build",
     "typecheck": "tsc --noEmit",
     "lint": "next lint --fix -d src",
     "format": "prettier --write \"**/*.{js,mjs,jsx,ts,tsx,json,css}\"",
