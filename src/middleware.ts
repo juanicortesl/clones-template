@@ -24,14 +24,17 @@ function getResponse(request: NextRequest): NextResponse {
     return NextResponse.next();
   }
 
+  const DEPLOYED_SITE = process.env["DEPLOYED_SITE"];
+  if (DEPLOYED_SITE) {
+    return rewritePath(request, DEPLOYED_SITE);
+  }
+
   const subdomain = getSubdomain(request.headers.get(`host`));
   if (!subdomain) {
     return NextResponse.next();
   }
 
-  const url = request.nextUrl.clone();
-  url.pathname = `/sites/${subdomain}${url.pathname}`;
-  return NextResponse.rewrite(url);
+  return rewritePath(request, subdomain);
 }
 
 function getSubdomain(host: string | null): string | null {
@@ -61,4 +64,10 @@ function addCorsHeaders(response: NextResponse): NextResponse {
     "Content-Type, Authorization",
   );
   return response;
+}
+
+function rewritePath(request: NextRequest, subdomain: string): NextResponse {
+  const url = request.nextUrl.clone();
+  url.pathname = `/sites/${subdomain}${url.pathname}`;
+  return NextResponse.rewrite(url);
 }
