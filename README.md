@@ -27,3 +27,4 @@ npm run dev
 ```
 
 <http://gmail.matrices.localhost:3000>
+<http://gcal.matrices.localhost:3000>
