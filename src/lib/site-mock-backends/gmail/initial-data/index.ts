@@ -3,7 +3,7 @@ import { GmailStoreData, Message } from "../types";
 import { labels } from "./labels";
 import { messages } from "./messages";
 import { users } from "./users";
-import { GetInitialDataParams } from "@/lib/site-utils/types";
+import { GetInitialDataParams } from "@/types/sites";
 
 export const getInitialGmailData = _.memoize(
   async ({

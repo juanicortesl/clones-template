@@ -31,7 +31,7 @@ import {
   isThreadSnoozed,
   isThreadStarred,
 } from "@/app/(gated)/sites/gmail/utils/thread";
-import { StripState } from "@/lib/site-utils/types";
+import { StripState } from "@/types/sites";
 import { memoizedObjectValues } from "@/lib/utils/memo";
 import { isNotNullish } from "@/types/utils";
 import {

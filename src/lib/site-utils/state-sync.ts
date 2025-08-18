@@ -10,7 +10,7 @@ import {
   GetInitialDataParams,
   OperationDefinitions,
   StripState,
-} from "./types";
+} from "../../types/sites";
 
 enablePatches();
 

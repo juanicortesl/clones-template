@@ -13,6 +13,7 @@
     "validate": "npm run typecheck && npm run lint && npm run format"
   },
   "dependencies": {
+    "@mui/icons-material": "^7.0.2",
     "base64url": "^3.0.1",
     "cheerio": "^1.1.0",
     "class-variance-authority": "^0.7.1",

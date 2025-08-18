@@ -12,7 +12,7 @@ import {
   nonEmptyStringSchema,
   timestampStringSchema,
 } from "@/lib/utils/zod";
-import { dateSchema } from "@/lib/site-utils/types";
+import { dateSchema } from "@/types/sites";
 
 export const GmailUserParamsSchema = z.object({
   email: emailSchema,

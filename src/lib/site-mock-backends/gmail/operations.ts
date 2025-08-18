@@ -41,7 +41,7 @@ import {
   generateThreadId,
 } from "@/app/(gated)/sites/gmail/utils/thread";
 import { mockNowMillis } from "@/lib/site-utils/time";
-import { OperationDefinitions } from "@/lib/site-utils/types";
+import { OperationDefinitions } from "@/types/sites";
 import { memoizedObjectValues } from "@/lib/utils/memo";
 import { isNotNullish } from "@/types/utils";
 import {
