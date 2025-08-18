@@ -8,7 +8,7 @@ import {
   initializeGmailStore,
 } from "@/lib/site-mock-backends/gmail";
 import { Spinner } from "@/components/ui/spinner";
-import { NextLayout } from "@/lib/types/next";
+import { NextLayout } from "@/types/next";
 
 const GmailLayout: NextLayout = memo(function GmailLayout({ children }) {
   useEffect(() => {

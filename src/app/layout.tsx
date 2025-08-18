@@ -3,7 +3,7 @@ import { Inconsolata } from "next/font/google";
 import { memo } from "react";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
-import { NextLayout } from "@/lib/types/next";
+import { NextLayout } from "@/types/next";
 
 const inconsolata = Inconsolata({
   subsets: ["latin"],
