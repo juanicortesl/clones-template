@@ -1,5 +1,5 @@
 import { ButtonHTMLAttributes, FC } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type IconButtonProps = {
   variant?: Variant;

@@ -10,7 +10,7 @@ import { IconButton } from "../ui/icon-button";
 import { isValidEmail } from "@/lib/utils/email";
 import { fuzzySearch } from "@/lib/utils/fuzzy";
 import { act } from "@/lib/utils/event-handlers";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { User } from "@/lib/site-mock-backends/gmail/types";
 import {
   useUsers,

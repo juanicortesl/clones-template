@@ -23,7 +23,7 @@ import iconGear from "@/app/(gated)/sites/gmail/assets/images/icon-gear.png";
 import iconPlus from "@/app/(gated)/sites/gmail/assets/images/icon-plus.png";
 import iconDropdown from "@/app/(gated)/sites/gmail/assets/images/icon-dropdown.png";
 import iconDropdownRight from "@/app/(gated)/sites/gmail/assets/images/icon-dropdown-right.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type SecondarySidebarButtonProps = {
   icon: Icon;

@@ -1,6 +1,6 @@
 import { FC } from "react";
 import { IconChevronDown } from "./icon-chevron-down";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type StatusPickerProps = {
   className?: string;

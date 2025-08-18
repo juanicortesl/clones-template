@@ -31,7 +31,7 @@ import {
   useOperations,
   useThreads,
 } from "@/lib/site-mock-backends/gmail/selectors";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import iconDropdown from "@/app/(gated)/sites/gmail/assets/images/icon-dropdown.png";
 
 export const ThreadList: FC = memo(function ThreadList() {

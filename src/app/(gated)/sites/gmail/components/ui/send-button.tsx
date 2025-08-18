@@ -3,7 +3,7 @@ import { FC, memo } from "react";
 import { Dropdown } from "./dropdown";
 import { DropdownOptions } from "./dropdown-options";
 import { DropdownOption } from "./dropdown-option";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import iconDropdownWhite from "@/app/(gated)/sites/gmail/assets/images/icon-dropdown-white.png";
 import iconScheduledBlue from "@/app/(gated)/sites/gmail/assets/images/icon-scheduled-blue.png";
 

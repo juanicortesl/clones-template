@@ -1,5 +1,5 @@
 import { FC, memo } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type IconDropdownProps = { className?: string; isOpen?: boolean };
 

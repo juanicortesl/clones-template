@@ -11,7 +11,7 @@ import {
 import { IconTextLines } from "../icons/icon-text-lines";
 import { getNodeElement } from "../../utils/compose";
 import { Button } from "../ui/button";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import iconLink from "@/app/(gated)/sites/gmail/assets/images/icon-link.png";
 import { addMissingProtocol } from "@/lib/utils/url";
 

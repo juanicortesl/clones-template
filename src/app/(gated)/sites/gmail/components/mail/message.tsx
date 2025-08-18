@@ -32,7 +32,7 @@ import {
 } from "@/app/(gated)/sites/gmail/utils/message";
 import iconReply from "@/app/(gated)/sites/gmail/assets/images/icon-reply.png";
 import iconForward from "@/app/(gated)/sites/gmail/assets/images/icon-forward.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { formatDate, mockNowDate } from "@/lib/site-utils/time";
 import iconScheduled from "@/app/(gated)/sites/gmail/assets/images/icon-scheduled.png";
 import { getUpdateSearchParamLink } from "@/lib/utils/url";

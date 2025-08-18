@@ -32,7 +32,7 @@ import {
   getMessageDate,
 } from "@/app/(gated)/sites/gmail/utils/message";
 import iconArrowLeft from "@/app/(gated)/sites/gmail/assets/images/icon-arrow-left.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { nn } from "@/lib/utils/types";
 
 type ThreadProps = {

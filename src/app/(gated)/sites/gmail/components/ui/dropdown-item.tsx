@@ -1,5 +1,5 @@
 import { FC, ReactNode, MouseEvent, CSSProperties, memo } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type DropdownItemProps = {
   onClick?: (e: MouseEvent<HTMLDivElement>) => void;

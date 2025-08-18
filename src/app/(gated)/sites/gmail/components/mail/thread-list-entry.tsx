@@ -20,7 +20,7 @@ import {
   slugToLabelId,
 } from "../../utils/labels";
 import { useUpdateSearchParamLink } from "@/lib/client/utils/url";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import {
   INBOX,
   locationLabelIdSet,

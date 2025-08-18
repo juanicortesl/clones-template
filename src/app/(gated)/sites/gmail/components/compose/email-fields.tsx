@@ -19,7 +19,7 @@ import {
 } from "@/lib/site-mock-backends/gmail/selectors";
 import { MessageId } from "@/lib/site-mock-backends/gmail/types";
 import { getMessageHeaderData } from "@/app/(gated)/sites/gmail/utils/message";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 export type EmailFieldsHandle = {
   focus: () => void;

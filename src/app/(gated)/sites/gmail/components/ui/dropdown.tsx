@@ -10,7 +10,7 @@ import {
 } from "react";
 import { IconButton } from "./icon-button";
 import iconDropdown from "@/app/(gated)/sites/gmail/assets/images/icon-dropdown.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type RenderTriggerFn = (props: {
   onClick: () => void;

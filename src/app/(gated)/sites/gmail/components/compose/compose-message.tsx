@@ -48,7 +48,7 @@ import iconStrikethrough from "@/app/(gated)/sites/gmail/assets/images/icon-stri
 import iconTrash from "@/app/(gated)/sites/gmail/assets/images/icon-trash.png";
 import iconUnderline from "@/app/(gated)/sites/gmail/assets/images/icon-underline.png";
 import iconUndo from "@/app/(gated)/sites/gmail/assets/images/icon-undo.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 export type ComposeMessageHandle = {
   focus: () => void;

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { FC } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import iconAvatar from "@/app/(gated)/sites/gmail/assets/images/icon-avatar.png";
 
 type AvatarProps = {

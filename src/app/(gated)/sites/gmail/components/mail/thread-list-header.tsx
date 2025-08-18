@@ -1,5 +1,5 @@
 import { FC, HTMLAttributes, memo } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type ThreadListHeaderProps = HTMLAttributes<HTMLDivElement>;
 

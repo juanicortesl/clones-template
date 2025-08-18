@@ -1,7 +1,7 @@
 import { FC, ReactNode, memo } from "react";
 import Image from "next/image";
 import iconColorPickerCheckmark from "@/app/(gated)/sites/gmail/assets/images/icon-color-picker-checkmark.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type FontColorPickerProps = {
   backgroundColor: string;

@@ -30,7 +30,7 @@ import {
   useThreads,
 } from "@/lib/site-mock-backends/gmail/selectors";
 import iconMore from "@/app/(gated)/sites/gmail/assets/images/icon-more.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type NestedLabelProps = { label: Label };
 

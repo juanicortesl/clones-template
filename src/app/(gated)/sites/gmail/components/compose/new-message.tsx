@@ -30,7 +30,7 @@ import {
   getMessageBodyDecoded,
   getMessageHeaderData,
 } from "@/app/(gated)/sites/gmail/utils/message";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type NewMessageProps = {
   messageId: MessageId;

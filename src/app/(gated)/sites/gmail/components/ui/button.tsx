@@ -1,6 +1,6 @@
 import { ComponentProps, FC, memo } from "react";
 import { type VariantProps, cva } from "class-variance-authority";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 const buttonVariants = cva(
   "inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 text-sm font-medium transition-colors disabled:pointer-events-none",

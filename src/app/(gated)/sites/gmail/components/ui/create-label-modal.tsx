@@ -26,7 +26,7 @@ import {
   useLabelsRecord,
   useOperations,
 } from "@/lib/site-mock-backends/gmail/selectors";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { nn } from "@/lib/utils/types";
 
 export const CreateLabelModal: FC = () => {

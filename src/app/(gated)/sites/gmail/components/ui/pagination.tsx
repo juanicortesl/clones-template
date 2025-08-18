@@ -3,7 +3,7 @@ import { FC } from "react";
 import { IconButton } from "./icon-button";
 import iconChevronRight from "@/app/(gated)/sites/gmail/assets/images/icon-chevron-right.png";
 import iconChevronLeft from "@/app/(gated)/sites/gmail/assets/images/icon-chevron-left.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type PaginationProps = {
   text?: string;

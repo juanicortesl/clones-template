@@ -1,6 +1,6 @@
 import { ComponentProps, FC, memo } from "react";
 import { cva, VariantProps } from "class-variance-authority";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 const inputVariants = cva(``, {
   variants: {

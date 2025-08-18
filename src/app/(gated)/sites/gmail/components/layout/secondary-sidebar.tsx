@@ -15,7 +15,7 @@ import { isThreadUnread } from "../../utils/thread";
 import { ModalContext } from "../ui/modal";
 import { CreateLabelModal } from "../ui/create-label-modal";
 import { NestedLabels } from "./nested-labels";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { useThreads } from "@/lib/site-mock-backends/gmail/selectors";
 import iconPlus from "@/app/(gated)/sites/gmail/assets/images/icon-plus.png";
 import { safeExec } from "@/lib/utils/error";

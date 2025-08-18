@@ -2,7 +2,7 @@ import { FC, memo } from "react";
 import Image from "next/image";
 import { Avatar } from "./avatar";
 import logoGoogle from "@/app/(gated)/sites/gmail/assets/images/logo-google.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 import { useSelf } from "@/lib/site-mock-backends/gmail/selectors";
 
 type AccountPickerProps = {

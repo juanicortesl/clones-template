@@ -1,5 +1,5 @@
 import { CSSProperties, FC, ReactNode, useLayoutEffect, useState } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type PopoverProps = {
   children: ReactNode;

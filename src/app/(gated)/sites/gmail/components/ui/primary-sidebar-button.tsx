@@ -3,7 +3,7 @@ import { FC, memo } from "react";
 import iconMail from "@/app/(gated)/sites/gmail/assets/images/icon-mail.png";
 import iconChat from "@/app/(gated)/sites/gmail/assets/images/icon-chat.png";
 import iconCamera from "@/app/(gated)/sites/gmail/assets/images/icon-camera.png";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils/classname";
 
 type PrimarySidebarButtonProps = {
   icon: Icon;
