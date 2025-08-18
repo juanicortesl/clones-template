@@ -1,4 +1,4 @@
-import { nn } from "../types";
+import { nn } from "../../../types/utils";
 import { NonErrorException } from "./cause";
 
 export function toError(err: NonNullable<unknown>): Error {

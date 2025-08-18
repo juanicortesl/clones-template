@@ -1,7 +1,7 @@
 import isURL from "validator/lib/isURL";
 
 import { ReadonlyURLSearchParams } from "next/navigation";
-import type { Nullable } from "@/lib/utils/types";
+import type { Nullable } from "@/types/utils";
 
 // For some reason, `encodeURIComponent` does not encode certain characters, so we use this to encode those characters.
 export function encodeURIComponentFixed(str: string): string {

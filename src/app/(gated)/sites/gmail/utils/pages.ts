@@ -4,7 +4,7 @@ import {
   Page,
   pageSchema,
 } from "@/lib/site-mock-backends/gmail/types";
-import { assertNever, nn } from "@/lib/utils/types";
+import { assertNever, nn } from "@/types/utils";
 
 export function getPageDisplayName(page: Page): string {
   switch (page) {

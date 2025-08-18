@@ -1,7 +1,7 @@
 import { StatusCodes } from "http-status-codes";
 import type { MiddlewareConfig, NextRequest } from "next/server";
 import { NextResponse } from "next/server";
-import { nf } from "./lib/utils/types";
+import { nf } from "./types/utils";
 import { SITES } from "./lib/config";
 
 export const config: MiddlewareConfig = {

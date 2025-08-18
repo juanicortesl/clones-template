@@ -43,7 +43,7 @@ import {
 import { mockNowMillis } from "@/lib/site-utils/time";
 import { OperationDefinitions } from "@/lib/site-utils/types";
 import { memoizedObjectValues } from "@/lib/utils/memo";
-import { isNotNullish } from "@/lib/utils/types";
+import { isNotNullish } from "@/types/utils";
 import {
   getCurrentLabelSlugByPathname,
   getCurrentPageByPathname,

@@ -1,7 +1,7 @@
 import _ from "lodash";
 import { v4 as uuid } from "uuid";
 
-import type { FromTypeofResult, TypeofResult } from "@/lib/utils/types";
+import type { FromTypeofResult, TypeofResult } from "@/types/utils";
 
 const objToId = new WeakMap<object, string>();
 export function getObjectId(obj: object): string {

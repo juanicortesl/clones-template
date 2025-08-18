@@ -42,7 +42,7 @@ import {
   getMessageBodyDecoded,
 } from "@/app/(gated)/sites/gmail/utils/message";
 import { stripHtml } from "@/lib/utils/html";
-import { nn } from "@/lib/utils/types";
+import { nn } from "@/types/utils";
 
 type ThreadListEntryProps = {
   thread: Thread;

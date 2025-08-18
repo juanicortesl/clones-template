@@ -33,7 +33,7 @@ import {
 } from "@/app/(gated)/sites/gmail/utils/thread";
 import { StripState } from "@/lib/site-utils/types";
 import { memoizedObjectValues } from "@/lib/utils/memo";
-import { isNotNullish } from "@/lib/utils/types";
+import { isNotNullish } from "@/types/utils";
 import {
   getCurrentCategoryByPathname,
   getCurrentLabelSlugByPathname,

@@ -27,7 +27,7 @@ import {
   useOperations,
 } from "@/lib/site-mock-backends/gmail/selectors";
 import { cn } from "@/lib/utils/classname";
-import { nn } from "@/lib/utils/types";
+import { nn } from "@/types/utils";
 
 export const CreateLabelModal: FC = () => {
   const { closeModal } = use(ModalContext);
