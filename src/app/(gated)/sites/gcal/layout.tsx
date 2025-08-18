@@ -5,12 +5,10 @@ import { GCalUIProvider } from "./components/GCalUIContext";
 import { RecurringModalProvider } from "./components/RecurringModalContext";
 import { IconError } from "./components/icons/icon-error";
 import {
-  gCalMockBackend,
   initializeGCalStore,
   useGCalStore,
 } from "@/lib/site-mock-backends/gcal";
 import { NextLayout } from "@/types/next";
-import { SessionTaskHelper } from "@/lib/site-utils/session-task-helper";
 
 const GCalLayout: NextLayout = memo(function GCalLayout({ children }) {
   useEffect(() => {
@@ -50,7 +48,6 @@ const GCalLayout: NextLayout = memo(function GCalLayout({ children }) {
 
   return (
     <>
-      <SessionTaskHelper mockBackend={gCalMockBackend} />
       <RecurringModalProvider>
         <GCalUIProvider>
           <div
