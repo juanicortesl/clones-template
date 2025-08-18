@@ -1,0 +1,1123 @@
+{
+  "user": {
+    "email": "jamie.taylor@salesforce.com",
+    "displayName": "Jamie Taylor"
+  },
+  "users": {
+    "manager": {
+      "id": "manager",
+      "email": "olivia.chen@salesforce.com",
+      "displayName": "Olivia Chen"
+    },
+    "ae": {
+      "id": "ae",
+      "email": "marcus.lee@salesforce.com",
+      "displayName": "Marcus Lee"
+    },
+    "self": {
+      "id": "self",
+      "email": "jamie.taylor@salesforce.com",
+      "displayName": "Jamie Taylor"
+    }
+  },
+  "calendars": {
+    "primary": {
+      "id": "primary",
+      "summary": "Personal",
+      "backgroundColor": "lavender",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ],
+      "accessRole": "owner"
+    },
+    "work": {
+      "id": "work",
+      "summary": "Work",
+      "backgroundColor": "blueberry",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ],
+      "accessRole": "owner"
+    },
+    "prospecting": {
+      "id": "prospecting",
+      "summary": "Prospecting",
+      "backgroundColor": "tomato",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 5
+        }
+      ],
+      "accessRole": "owner"
+    },
+    "manager_calendar": {
+      "id": "manager_calendar",
+      "summary": "Olivia Chen",
+      "backgroundColor": "tangerine",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 30
+        }
+      ],
+      "accessRole": "reader"
+    },
+    "ae_calendar": {
+      "id": "ae_calendar",
+      "summary": "Marcus Lee",
+      "backgroundColor": "grape",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 30
+        }
+      ],
+      "accessRole": "reader"
+    },
+    "holidays": {
+      "id": "holidays",
+      "summary": "Holidays in United States",
+      "backgroundColor": "graphite",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    },
+    "birthdays": {
+      "id": "birthdays",
+      "summary": "Birthdays",
+      "backgroundColor": "peacock",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    }
+  },
+  "events": {
+    "p01-gym": {
+      "id": "p01-gym",
+      "calendarId": "primary",
+      "summary": "Morning Gym",
+      "start": "2030-03-02T06:00:00",
+      "end": "2030-03-02T07:00:00"
+    },
+    "p02-run": {
+      "id": "p02-run",
+      "calendarId": "primary",
+      "summary": "Morning Run",
+      "start": "2030-03-03T06:00:00",
+      "end": "2030-03-03T06:30:00",
+      "recurrence": "daily"
+    },
+    "p03-dentist": {
+      "id": "p03-dentist",
+      "calendarId": "primary",
+      "summary": "Dentist Appointment",
+      "start": "2030-03-05T10:00:00",
+      "end": "2030-03-05T11:00:00"
+    },
+    "p04-anniversary": {
+      "id": "p04-anniversary",
+      "calendarId": "primary",
+      "summary": "Parents Anniversary",
+      "start": "2030-03-12",
+      "end": "2030-03-12",
+      "transparency": "transparent"
+    },
+    "p05-flight-nyc": {
+      "id": "p05-flight-nyc",
+      "calendarId": "primary",
+      "summary": "Flight to NYC",
+      "start": "2030-03-09T08:00:00",
+      "end": "2030-03-09T12:00:00",
+      "status": "tentative"
+    },
+    "p06-nyc-pto": {
+      "id": "p06-nyc-pto",
+      "calendarId": "primary",
+      "summary": "PTO in NYC",
+      "start": "2030-03-10",
+      "end": "2030-03-10",
+      "transparency": "transparent"
+    },
+    "p07-return-flight": {
+      "id": "p07-return-flight",
+      "calendarId": "primary",
+      "summary": "Return Flight",
+      "start": "2030-03-11T18:00:00",
+      "end": "2030-03-11T22:00:00"
+    },
+    "p08-dinner-alex": {
+      "id": "p08-dinner-alex",
+      "calendarId": "primary",
+      "summary": "Dinner with Alex",
+      "start": "2030-03-13T19:00:00",
+      "end": "2030-03-13T21:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "alex.johnson@gmail.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "p09-lunch-fav": {
+      "id": "p09-lunch-fav",
+      "calendarId": "primary",
+      "summary": "Lunch at Favorite Cafe",
+      "start": "2030-03-14T12:00:00",
+      "end": "2030-03-14T13:00:00",
+      "status": "cancelled"
+    },
+    "p10-doctor": {
+      "id": "p10-doctor",
+      "calendarId": "primary",
+      "summary": "Doctor Follow-up",
+      "start": "2030-03-14T07:30:00",
+      "end": "2030-03-14T08:00:00"
+    },
+    "p11-hike": {
+      "id": "p11-hike",
+      "calendarId": "primary",
+      "summary": "Weekend Hike",
+      "start": "2030-03-16",
+      "end": "2030-03-16"
+    },
+    "p12-grocery": {
+      "id": "p12-grocery",
+      "calendarId": "primary",
+      "summary": "Grocery Shopping",
+      "start": "2030-03-17T18:00:00",
+      "end": "2030-03-17T18:30:00"
+    },
+    "p13-call-parents": {
+      "id": "p13-call-parents",
+      "calendarId": "primary",
+      "summary": "Call Parents",
+      "start": "2030-03-17T20:00:00",
+      "end": "2030-03-17T21:00:00"
+    },
+    "p14-meditation": {
+      "id": "p14-meditation",
+      "calendarId": "primary",
+      "summary": "Morning Meditation",
+      "start": "2030-03-18T06:30:00",
+      "end": "2030-03-18T07:00:00",
+      "recurrence": "daily"
+    },
+    "p15-bookclub": {
+      "id": "p15-bookclub",
+      "calendarId": "primary",
+      "summary": "Book Club",
+      "start": "2030-03-18T19:00:00",
+      "end": "2030-03-18T20:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "bookclub@example.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "p16-oil-change": {
+      "id": "p16-oil-change",
+      "calendarId": "primary",
+      "summary": "Car Oil Change",
+      "start": "2030-03-20T09:00:00",
+      "end": "2030-03-20T10:00:00"
+    },
+    "p17-friend-bday": {
+      "id": "p17-friend-bday",
+      "calendarId": "primary",
+      "summary": "Friend's Birthday",
+      "start": "2030-03-21",
+      "end": "2030-03-21"
+    },
+    "p18-weekly-budget": {
+      "id": "p18-weekly-budget",
+      "calendarId": "primary",
+      "summary": "Weekly Budget Review",
+      "start": "2030-03-22T20:00:00",
+      "end": "2030-03-22T20:30:00",
+      "recurrence": "weekly"
+    },
+    "p19-date-night": {
+      "id": "p19-date-night",
+      "calendarId": "primary",
+      "summary": "Date Night",
+      "start": "2030-03-23T19:00:00",
+      "end": "2030-03-23T22:00:00"
+    },
+    "p20-home-cleaning": {
+      "id": "p20-home-cleaning",
+      "calendarId": "primary",
+      "summary": "Home Deep Cleaning",
+      "start": "2030-03-24",
+      "end": "2030-03-24"
+    },
+    "p21-run-5k": {
+      "id": "p21-run-5k",
+      "calendarId": "primary",
+      "summary": "Local 5K Run",
+      "start": "2030-03-25T08:00:00",
+      "end": "2030-03-25T09:00:00"
+    },
+    "p22-volunteer": {
+      "id": "p22-volunteer",
+      "calendarId": "primary",
+      "summary": "Community Volunteering",
+      "start": "2030-03-26T09:00:00",
+      "end": "2030-03-26T12:00:00"
+    },
+    "p23-yoga": {
+      "id": "p23-yoga",
+      "calendarId": "primary",
+      "summary": "Evening Yoga",
+      "start": "2030-03-27T18:00:00",
+      "end": "2030-03-27T19:00:00"
+    },
+    "p24-side-project": {
+      "id": "p24-side-project",
+      "calendarId": "primary",
+      "summary": "Side Project Coding",
+      "start": "2030-03-28T14:00:00",
+      "end": "2030-03-28T17:00:00"
+    },
+    "p25-flight-la": {
+      "id": "p25-flight-la",
+      "calendarId": "primary",
+      "summary": "Flight to LA",
+      "start": "2030-03-30T07:00:00",
+      "end": "2030-03-30T10:00:00",
+      "status": "tentative"
+    },
+    "p26-la-conf": {
+      "id": "p26-la-conf",
+      "calendarId": "primary",
+      "summary": "Tech Conference LA",
+      "start": "2030-03-31",
+      "end": "2030-03-31"
+    },
+    "p27-flight-back": {
+      "id": "p27-flight-back",
+      "calendarId": "primary",
+      "summary": "Return from LA",
+      "start": "2030-04-02T18:00:00",
+      "end": "2030-04-02T23:00:00"
+    },
+    "p28-laundry": {
+      "id": "p28-laundry",
+      "calendarId": "primary",
+      "summary": "Laundry",
+      "start": "2030-03-15T17:00:00",
+      "end": "2030-03-15T18:00:00"
+    },
+    "p29-brunch": {
+      "id": "p29-brunch",
+      "calendarId": "primary",
+      "summary": "Sunday Brunch",
+      "start": "2030-03-17T11:00:00",
+      "end": "2030-03-17T12:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "alex.johnson@gmail.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "p30-kim-wedding": {
+      "id": "p30-kim-wedding",
+      "calendarId": "primary",
+      "summary": "Kim & Taylor Wedding",
+      "start": "2030-04-05",
+      "end": "2030-04-05"
+    },
+    "w01-standup": {
+      "id": "w01-standup",
+      "calendarId": "work",
+      "summary": "Weekly Sales Stand‑up",
+      "start": "2030-03-04T09:00:00",
+      "end": "2030-03-04T09:30:00",
+      "recurrence": "weekly",
+      "attendees": [
+        {
+          "email": "olivia.chen@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "marcus.lee@salesforce.com",
+          "responseStatus": "needsAction"
+        }
+      ],
+      "conferenceData": {
+        "conferenceId": "standup123"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 5
+          }
+        ]
+      }
+    },
+    "w02-pipeline-review": {
+      "id": "w02-pipeline-review",
+      "calendarId": "work",
+      "summary": "Pipeline Review",
+      "start": "2030-03-04T11:00:00",
+      "end": "2030-03-04T12:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "olivia.chen@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w03-1on1-manager": {
+      "id": "w03-1on1-manager",
+      "calendarId": "work",
+      "summary": "1:1 with Olivia",
+      "start": "2030-03-05T14:00:00",
+      "end": "2030-03-05T14:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "olivia.chen@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w04-demo-prep": {
+      "id": "w04-demo-prep",
+      "calendarId": "work",
+      "summary": "Demo Prep Session",
+      "start": "2030-03-06T10:00:00",
+      "end": "2030-03-06T11:30:00"
+    },
+    "w05-product-training": {
+      "id": "w05-product-training",
+      "calendarId": "work",
+      "summary": "Product Training",
+      "start": "2030-03-07T15:00:00",
+      "end": "2030-03-07T16:00:00"
+    },
+    "w06-sales-kickoff": {
+      "id": "w06-sales-kickoff",
+      "calendarId": "work",
+      "summary": "Sales Kickoff",
+      "start": "2030-03-01T09:00:00",
+      "end": "2030-03-01T11:00:00"
+    },
+    "w07-team-lunch": {
+      "id": "w07-team-lunch",
+      "calendarId": "work",
+      "summary": "Team Lunch",
+      "start": "2030-03-08T12:00:00",
+      "end": "2030-03-08T13:00:00",
+      "status": "tentative"
+    },
+    "w08-prospect-call-1": {
+      "id": "w08-prospect-call-1",
+      "calendarId": "work",
+      "summary": "Call: Brooks Corp",
+      "start": "2030-03-11T09:00:00",
+      "end": "2030-03-11T09:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "samantha.brooks@prospectinc.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w09-prospect-call-2": {
+      "id": "w09-prospect-call-2",
+      "calendarId": "work",
+      "summary": "Call: Kim Industries",
+      "start": "2030-03-11T10:00:00",
+      "end": "2030-03-11T10:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "robert.kim@kimindustries.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w10-prospect-call-3": {
+      "id": "w10-prospect-call-3",
+      "calendarId": "work",
+      "summary": "Call: Quantum Ltd",
+      "start": "2030-03-11T11:00:00",
+      "end": "2030-03-11T11:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "info@quantumltd.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "w11-strategy-session": {
+      "id": "w11-strategy-session",
+      "calendarId": "work",
+      "summary": "Go‑to‑Market Strategy",
+      "start": "2030-03-12T15:00:00",
+      "end": "2030-03-12T16:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "marcus.lee@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w12-demo-client1": {
+      "id": "w12-demo-client1",
+      "calendarId": "work",
+      "summary": "Demo: Brooks Corp",
+      "start": "2030-03-13T10:00:00",
+      "end": "2030-03-13T11:00:00",
+      "conferenceData": {
+        "conferenceId": "meet-brooks"
+      }
+    },
+    "w13-demo-client2": {
+      "id": "w13-demo-client2",
+      "calendarId": "work",
+      "summary": "Demo: Kim Industries",
+      "start": "2030-03-14T10:00:00",
+      "end": "2030-03-14T11:00:00",
+      "status": "tentative"
+    },
+    "w14-forecast-meeting": {
+      "id": "w14-forecast-meeting",
+      "calendarId": "work",
+      "summary": "Forecast Meeting",
+      "start": "2030-03-14T13:00:00",
+      "end": "2030-03-14T14:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "olivia.chen@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w15-quarterly-review": {
+      "id": "w15-quarterly-review",
+      "calendarId": "work",
+      "summary": "Quarterly Ops Review",
+      "start": "2030-03-18T09:00:00",
+      "end": "2030-03-18T12:00:00"
+    },
+    "w16-training-session": {
+      "id": "w16-training-session",
+      "calendarId": "work",
+      "summary": "Advanced Product Training",
+      "start": "2030-03-19T14:00:00",
+      "end": "2030-03-19T16:00:00"
+    },
+    "w17-csm-handoff": {
+      "id": "w17-csm-handoff",
+      "calendarId": "work",
+      "summary": "CSM Handoff: Brooks",
+      "start": "2030-03-20T11:30:00",
+      "end": "2030-03-20T12:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "csm@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "w18-prospect-demo": {
+      "id": "w18-prospect-demo",
+      "calendarId": "work",
+      "summary": "Prospect Demo: Quantum",
+      "start": "2030-03-21T15:00:00",
+      "end": "2030-03-21T16:00:00"
+    },
+    "w19-all-hands": {
+      "id": "w19-all-hands",
+      "calendarId": "work",
+      "summary": "Company All‑Hands",
+      "start": "2030-03-22T10:00:00",
+      "end": "2030-03-22T11:30:00"
+    },
+    "w20-salesforce-live": {
+      "id": "w20-salesforce-live",
+      "calendarId": "work",
+      "summary": "Salesforce Live",
+      "start": "2030-03-25",
+      "end": "2030-03-25"
+    },
+    "pr01-call-brooks": {
+      "id": "pr01-call-brooks",
+      "calendarId": "prospecting",
+      "summary": "Initial Call – Brooks Corp",
+      "start": "2030-03-04T16:00:00",
+      "end": "2030-03-04T16:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "samantha.brooks@prospectinc.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 15
+          }
+        ]
+      }
+    },
+    "pr02-call-kim": {
+      "id": "pr02-call-kim",
+      "calendarId": "prospecting",
+      "summary": "Initial Call – Kim Industries",
+      "start": "2030-03-05T16:00:00",
+      "end": "2030-03-05T16:30:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "robert.kim@kimindustries.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "pr03-demo-brooks": {
+      "id": "pr03-demo-brooks",
+      "calendarId": "prospecting",
+      "summary": "Demo – Brooks Corp",
+      "start": "2030-03-06T17:00:00",
+      "end": "2030-03-06T18:00:00"
+    },
+    "pr04-demo-kim": {
+      "id": "pr04-demo-kim",
+      "calendarId": "prospecting",
+      "summary": "Demo – Kim Industries",
+      "start": "2030-03-07T17:00:00",
+      "end": "2030-03-07T18:00:00"
+    },
+    "pr05-followup-brooks": {
+      "id": "pr05-followup-brooks",
+      "calendarId": "prospecting",
+      "summary": "Follow‑up – Brooks",
+      "start": "2030-03-08T16:30:00",
+      "end": "2030-03-08T17:00:00"
+    },
+    "pr06-negotiation-brooks": {
+      "id": "pr06-negotiation-brooks",
+      "calendarId": "prospecting",
+      "summary": "Negotiation – Brooks",
+      "start": "2030-03-12T09:00:00",
+      "end": "2030-03-12T09:30:00"
+    },
+    "pr07-followup-kim": {
+      "id": "pr07-followup-kim",
+      "calendarId": "prospecting",
+      "summary": "Follow‑up – Kim",
+      "start": "2030-03-12T09:30:00",
+      "end": "2030-03-12T10:00:00"
+    },
+    "pr08-email-block": {
+      "id": "pr08-email-block",
+      "calendarId": "prospecting",
+      "summary": "Prospecting Email Block",
+      "start": "2030-03-13T16:00:00",
+      "end": "2030-03-13T17:00:00"
+    },
+    "pr09-lead-list": {
+      "id": "pr09-lead-list",
+      "calendarId": "prospecting",
+      "summary": "Lead List Review",
+      "start": "2030-03-14T16:00:00",
+      "end": "2030-03-14T17:00:00"
+    },
+    "pr10-call-omni": {
+      "id": "pr10-call-omni",
+      "calendarId": "prospecting",
+      "summary": "Intro Call – Omni Solutions",
+      "start": "2030-03-15T10:00:00",
+      "end": "2030-03-15T10:30:00"
+    },
+    "pr11-demo-omni": {
+      "id": "pr11-demo-omni",
+      "calendarId": "prospecting",
+      "summary": "Demo – Omni Solutions",
+      "start": "2030-03-18T11:00:00",
+      "end": "2030-03-18T12:00:00"
+    },
+    "pr12-call-delta": {
+      "id": "pr12-call-delta",
+      "calendarId": "prospecting",
+      "summary": "Call – Delta Corp",
+      "start": "2030-03-19T09:00:00",
+      "end": "2030-03-19T09:30:00"
+    },
+    "pr13-demo-delta": {
+      "id": "pr13-demo-delta",
+      "calendarId": "prospecting",
+      "summary": "Demo – Delta Corp",
+      "start": "2030-03-20T10:00:00",
+      "end": "2030-03-20T11:00:00"
+    },
+    "pr14-email-block": {
+      "id": "pr14-email-block",
+      "calendarId": "prospecting",
+      "summary": "Prospecting Email Block",
+      "start": "2030-03-21T16:00:00",
+      "end": "2030-03-21T17:00:00",
+      "recurrence": "weekly"
+    },
+    "pr15-checkin-kim": {
+      "id": "pr15-checkin-kim",
+      "calendarId": "prospecting",
+      "summary": "Check‑in – Kim",
+      "start": "2030-03-22T15:00:00",
+      "end": "2030-03-22T15:15:00"
+    },
+    "pr16-proposal-brooks": {
+      "id": "pr16-proposal-brooks",
+      "calendarId": "prospecting",
+      "summary": "Proposal Review – Brooks",
+      "start": "2030-03-25T13:00:00",
+      "end": "2030-03-25T14:00:00"
+    },
+    "pr17-proposal-omni": {
+      "id": "pr17-proposal-omni",
+      "calendarId": "prospecting",
+      "summary": "Proposal Review – Omni",
+      "start": "2030-03-26T13:00:00",
+      "end": "2030-03-26T14:00:00"
+    },
+    "pr18-contract-brooks": {
+      "id": "pr18-contract-brooks",
+      "calendarId": "prospecting",
+      "summary": "Contract Review – Brooks",
+      "start": "2030-03-27T15:00:00",
+      "end": "2030-03-27T16:00:00",
+      "status": "tentative"
+    },
+    "pr19-contract-sign": {
+      "id": "pr19-contract-sign",
+      "calendarId": "prospecting",
+      "summary": "Contract Signing – Brooks",
+      "start": "2030-03-29T11:00:00",
+      "end": "2030-03-29T11:30:00",
+      "status": "cancelled"
+    },
+    "pr20-list-refresh": {
+      "id": "pr20-list-refresh",
+      "calendarId": "prospecting",
+      "summary": "Prospect List Refresh",
+      "start": "2030-03-30T09:00:00",
+      "end": "2030-03-30T10:00:00"
+    },
+    "m01-run": {
+      "id": "m01-run",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Morning Run",
+      "start": "2030-03-02T06:00:00",
+      "end": "2030-03-02T07:00:00"
+    },
+    "m02-dropoff": {
+      "id": "m02-dropoff",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "School Drop‑off",
+      "start": "2030-03-04T07:30:00",
+      "end": "2030-03-04T08:00:00"
+    },
+    "m03-grocery": {
+      "id": "m03-grocery",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Grocery Pickup",
+      "start": "2030-03-05T17:30:00",
+      "end": "2030-03-05T18:00:00"
+    },
+    "m04-dinner": {
+      "id": "m04-dinner",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Family Dinner",
+      "start": "2030-03-06T19:00:00",
+      "end": "2030-03-06T20:30:00"
+    },
+    "m05-yoga": {
+      "id": "m05-yoga",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Evening Yoga",
+      "start": "2030-03-07T18:00:00",
+      "end": "2030-03-07T19:00:00"
+    },
+    "m06-haircut": {
+      "id": "m06-haircut",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Haircut",
+      "start": "2030-03-08T09:00:00",
+      "end": "2030-03-08T09:45:00"
+    },
+    "m07-birthday": {
+      "id": "m07-birthday",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Dad's Birthday",
+      "start": "2030-03-09",
+      "end": "2030-03-09"
+    },
+    "m08-car-service": {
+      "id": "m08-car-service",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Car Service",
+      "start": "2030-03-10T08:00:00",
+      "end": "2030-03-10T10:00:00"
+    },
+    "m09-book-club": {
+      "id": "m09-book-club",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Book Club",
+      "start": "2030-03-11T19:00:00",
+      "end": "2030-03-11T20:30:00"
+    },
+    "m10-gym": {
+      "id": "m10-gym",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Gym",
+      "start": "2030-03-12T06:00:00",
+      "end": "2030-03-12T07:00:00"
+    },
+    "m11-piano": {
+      "id": "m11-piano",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Piano Lesson (Kid)",
+      "start": "2030-03-13T17:00:00",
+      "end": "2030-03-13T18:00:00"
+    },
+    "m12-lunch-friend": {
+      "id": "m12-lunch-friend",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Lunch with Sara",
+      "start": "2030-03-14T12:30:00",
+      "end": "2030-03-14T13:30:00"
+    },
+    "m13-hike": {
+      "id": "m13-hike",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Weekend Hike",
+      "start": "2030-03-16",
+      "end": "2030-03-16"
+    },
+    "m14-dentist": {
+      "id": "m14-dentist",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Dentist",
+      "start": "2030-03-18T09:00:00",
+      "end": "2030-03-18T10:00:00"
+    },
+    "m15-school-play": {
+      "id": "m15-school-play",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "School Play",
+      "start": "2030-03-20T18:00:00",
+      "end": "2030-03-20T20:00:00"
+    },
+    "m16-vacation-day": {
+      "id": "m16-vacation-day",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Vacation Day",
+      "start": "2030-03-22",
+      "end": "2030-03-22"
+    },
+    "m17-pta": {
+      "id": "m17-pta",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "PTA Meeting",
+      "start": "2030-03-24T19:00:00",
+      "end": "2030-03-24T20:00:00"
+    },
+    "m18-gardening": {
+      "id": "m18-gardening",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Gardening",
+      "start": "2030-03-25T08:00:00",
+      "end": "2030-03-25T10:00:00"
+    },
+    "m19-date-night": {
+      "id": "m19-date-night",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Date Night",
+      "start": "2030-03-27T19:00:00",
+      "end": "2030-03-27T22:00:00"
+    },
+    "m20-ski-trip": {
+      "id": "m20-ski-trip",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Ski Trip",
+      "start": "2030-03-29",
+      "end": "2030-03-29",
+      "status": "tentative"
+    },
+    "ae01-flight": {
+      "id": "ae01-flight",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Flight to Boston",
+      "start": "2030-03-02T07:00:00",
+      "end": "2030-03-02T11:00:00"
+    },
+    "ae02-demo": {
+      "id": "ae02-demo",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Customer Demo",
+      "start": "2030-03-04T10:00:00",
+      "end": "2030-03-04T11:00:00"
+    },
+    "ae03-dinner": {
+      "id": "ae03-dinner",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Dinner with Client",
+      "start": "2030-03-04T19:00:00",
+      "end": "2030-03-04T21:00:00"
+    },
+    "ae04-site-visit": {
+      "id": "ae04-site-visit",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Site Visit",
+      "start": "2030-03-05T09:00:00",
+      "end": "2030-03-05T12:00:00"
+    },
+    "ae05-sales-meet": {
+      "id": "ae05-sales-meet",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Sales Meeting",
+      "start": "2030-03-06T14:00:00",
+      "end": "2030-03-06T15:00:00"
+    },
+    "ae06-run": {
+      "id": "ae06-run",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Morning Run",
+      "start": "2030-03-07T06:00:00",
+      "end": "2030-03-07T07:00:00"
+    },
+    "ae07-lunch": {
+      "id": "ae07-lunch",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Lunch with Jamie",
+      "start": "2030-03-08T12:00:00",
+      "end": "2030-03-08T13:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        }
+      ]
+    },
+    "ae08-check-in": {
+      "id": "ae08-check-in",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Prospect Check‑in",
+      "start": "2030-03-09T15:00:00",
+      "end": "2030-03-09T15:30:00"
+    },
+    "ae09-coffee": {
+      "id": "ae09-coffee",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Coffee with Olivia",
+      "start": "2030-03-11T08:30:00",
+      "end": "2030-03-11T09:00:00",
+      "attendees": [
+        {
+          "email": "jamie.taylor@salesforce.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "olivia.chen@salesforce.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "ae10-demo-2": {
+      "id": "ae10-demo-2",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Demo – Delta Corp",
+      "start": "2030-03-12T11:00:00",
+      "end": "2030-03-12T12:00:00"
+    },
+    "ae11-travel-day": {
+      "id": "ae11-travel-day",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Travel Day",
+      "start": "2030-03-13",
+      "end": "2030-03-13"
+    },
+    "ae12-conference": {
+      "id": "ae12-conference",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Industry Conference",
+      "start": "2030-03-14",
+      "end": "2030-03-15"
+    },
+    "ae13-flight-home": {
+      "id": "ae13-flight-home",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Flight Home",
+      "start": "2030-03-16T18:00:00",
+      "end": "2030-03-16T22:00:00"
+    },
+    "ae14-family-dinner": {
+      "id": "ae14-family-dinner",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Family Dinner",
+      "start": "2030-03-17T19:00:00",
+      "end": "2030-03-17T21:00:00"
+    },
+    "ae15-webinar": {
+      "id": "ae15-webinar",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Host Webinar",
+      "start": "2030-03-19T10:00:00",
+      "end": "2030-03-19T11:00:00"
+    },
+    "ae16-gym": {
+      "id": "ae16-gym",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Gym",
+      "start": "2030-03-20T06:00:00",
+      "end": "2030-03-20T07:00:00"
+    },
+    "ae17-demo-omni": {
+      "id": "ae17-demo-omni",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Demo – Omni Solutions",
+      "start": "2030-03-21T14:00:00",
+      "end": "2030-03-21T15:00:00"
+    },
+    "ae18-strategy": {
+      "id": "ae18-strategy",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Strategy Session",
+      "start": "2030-03-22T16:00:00",
+      "end": "2030-03-22T17:30:00"
+    },
+    "ae19-off": {
+      "id": "ae19-off",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Day Off",
+      "start": "2030-03-25",
+      "end": "2030-03-25",
+      "status": "tentative"
+    },
+    "ae20-health-check": {
+      "id": "ae20-health-check",
+      "creatorId": "ae",
+      "calendarId": "ae_calendar",
+      "summary": "Annual Health Check",
+      "start": "2030-03-28T09:00:00",
+      "end": "2030-03-28T11:00:00"
+    }
+  }
+}

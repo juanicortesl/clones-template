@@ -1,0 +1,148 @@
+import { CalendarUser } from "../types";
+import { commonPeople } from "@/lib/site-utils/common-data";
+
+export const anthropicUsers: Record<string, CalendarUser> = {
+  self: {
+    id: "self",
+    email: commonPeople.shaya.email,
+    displayName: commonPeople.shaya.name,
+    avatar: commonPeople.shaya.avatar,
+    primaryCalendarId: "primary",
+  },
+  manager: {
+    id: "manager",
+    email: commonPeople.nicholas.email,
+    displayName: commonPeople.nicholas.name,
+    avatar: commonPeople.nicholas.avatar,
+    primaryCalendarId: "manager_calendar",
+  },
+  colleague1: {
+    id: "colleague1",
+    email: commonPeople.deepak.email,
+    displayName: commonPeople.deepak.name,
+    avatar: commonPeople.deepak.avatar,
+    primaryCalendarId: "colleague1_calendar",
+  },
+  colleague2: {
+    id: "colleague2",
+    email: commonPeople.xavier.email,
+    displayName: commonPeople.xavier.name,
+    avatar: commonPeople.xavier.avatar,
+    primaryCalendarId: "colleague2_calendar",
+  },
+  product: {
+    id: "product",
+    email: commonPeople.cat.email,
+    displayName: commonPeople.cat.name,
+    avatar: commonPeople.cat.avatar,
+    primaryCalendarId: "product_calendar",
+  },
+  design: {
+    id: "design",
+    email: commonPeople.nicolas.email,
+    displayName: commonPeople.nicolas.name,
+    avatar: commonPeople.nicolas.avatar,
+    primaryCalendarId: "design_calendar",
+  },
+  sister: {
+    id: "sister",
+    email: commonPeople.avaZarkesh.email,
+    displayName: commonPeople.avaZarkesh.name,
+    avatar: commonPeople.avaZarkesh.avatar,
+    primaryCalendarId: "sister_calendar",
+  },
+  dad: {
+    id: "dad",
+    email: commonPeople.amirZarkesh.email,
+    displayName: commonPeople.amirZarkesh.name,
+    avatar: commonPeople.amirZarkesh.avatar,
+    primaryCalendarId: "dad_calendar",
+  },
+  friend1: {
+    id: "friend1",
+    email: commonPeople.john.email,
+    displayName: commonPeople.john.name,
+    avatar: commonPeople.john.avatar,
+    primaryCalendarId: "friend1_calendar",
+  },
+  friend2: {
+    id: "friend2",
+    email: commonPeople.axel.email,
+    displayName: commonPeople.axel.name,
+    avatar: commonPeople.axel.avatar,
+    primaryCalendarId: "friend2_calendar",
+  },
+};
+
+export const amazonUsers = {
+  self: {
+    id: "self",
+    email: commonPeople.inigo.email,
+    displayName: commonPeople.inigo.name,
+    avatar: commonPeople.inigo.avatar,
+    primaryCalendarId: "primary",
+  },
+  manager: {
+    id: "manager",
+    email: commonPeople.fake2.email,
+    displayName: commonPeople.fake2.name,
+    avatar: commonPeople.fake2.avatar,
+    primaryCalendarId: "manager_calendar",
+  },
+  colleague1: {
+    id: "colleague1",
+    email: commonPeople.sameep.email,
+    displayName: commonPeople.sameep.name,
+    avatar: commonPeople.sameep.avatar,
+    primaryCalendarId: "colleague1_calendar",
+  },
+  colleague2: {
+    id: "colleague2",
+    email: commonPeople.trace.email,
+    displayName: commonPeople.trace.name,
+    avatar: commonPeople.trace.avatar,
+    primaryCalendarId: "colleague2_calendar",
+  },
+  product: {
+    id: "product",
+    email: commonPeople.kadhir.email,
+    displayName: commonPeople.kadhir.name,
+    avatar: commonPeople.kadhir.avatar,
+    primaryCalendarId: "product_calendar",
+  },
+  design: {
+    id: "design",
+    email: commonPeople.fake1.email,
+    displayName: commonPeople.fake1.name,
+    avatar: commonPeople.fake1.avatar,
+    primaryCalendarId: "design_calendar",
+  },
+  sister: {
+    id: "sister",
+    email: commonPeople.fake3.email,
+    displayName: commonPeople.fake3.name,
+    avatar: commonPeople.fake3.avatar,
+    primaryCalendarId: "sister_calendar",
+  },
+  dad: {
+    id: "dad",
+    email: commonPeople.fake4.email,
+    displayName: commonPeople.fake4.name,
+    avatar: commonPeople.fake4.avatar,
+    primaryCalendarId: "dad_calendar",
+  },
+  friend1: {
+    id: "friend1",
+    email: commonPeople.grantsanderson.email,
+    displayName: commonPeople.grantsanderson.name,
+    avatar: commonPeople.grantsanderson.avatar,
+    primaryCalendarId: "friend1_calendar",
+  },
+  friend2: {
+    id: "friend2",
+    email: commonPeople.geoffreyhinton.email,
+    displayName: commonPeople.geoffreyhinton.name,
+    avatar: commonPeople.geoffreyhinton.avatar,
+    primaryCalendarId: "friend2_calendar",
+  },
+};

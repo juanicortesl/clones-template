@@ -1,0 +1,2550 @@
+{
+  "user": {
+    "email": "alex.jordan@google.com",
+    "displayName": "Alex Jordan"
+  },
+  "users": {
+    "designer": {
+      "id": "designer",
+      "email": "sam.lee@google.com",
+      "displayName": "Sam Lee"
+    },
+    "dev1": {
+      "id": "dev1",
+      "email": "taylor.chen@google.com",
+      "displayName": "Taylor Chen"
+    },
+    "dev2": {
+      "id": "dev2",
+      "email": "jordan.patel@google.com",
+      "displayName": "Jordan Patel"
+    },
+    "qa": {
+      "id": "qa",
+      "email": "morgan.davis@google.com",
+      "displayName": "Morgan Davis"
+    },
+    "vp": {
+      "id": "vp",
+      "email": "patricia.oconnor@google.com",
+      "displayName": "Patricia O'Connor"
+    },
+    "partner": {
+      "id": "partner",
+      "email": "jamie.jordan@example.com",
+      "displayName": "Jamie Jordan"
+    },
+    "self": {
+      "id": "self",
+      "email": "alex.jordan@google.com",
+      "displayName": "Alex Jordan"
+    }
+  },
+  "calendars": {
+    "primary": {
+      "id": "primary",
+      "summary": "My Calendar",
+      "backgroundColor": "blueberry",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ],
+      "accessRole": "owner"
+    },
+    "work": {
+      "id": "work",
+      "summary": "Project Alpha Calendar",
+      "backgroundColor": "peacock",
+      "defaultReminders": [
+        {
+          "method": "email",
+          "minutes": 30
+        }
+      ],
+      "accessRole": "owner"
+    },
+    "holidays": {
+      "id": "holidays",
+      "summary": "Holidays in United States",
+      "backgroundColor": "lavender",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    },
+    "birthdays": {
+      "id": "birthdays",
+      "summary": "Birthdays",
+      "backgroundColor": "flamingo",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    },
+    "designer_calendar": {
+      "id": "designer_calendar",
+      "summary": "Sam Lee",
+      "backgroundColor": "banana",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "dev1_calendar": {
+      "id": "dev1_calendar",
+      "summary": "Taylor Chen",
+      "backgroundColor": "tangerine",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "dev2_calendar": {
+      "id": "dev2_calendar",
+      "summary": "Jordan Patel",
+      "backgroundColor": "basil",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "qa_calendar": {
+      "id": "qa_calendar",
+      "summary": "Morgan Davis",
+      "backgroundColor": "graphite",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "vp_calendar": {
+      "id": "vp_calendar",
+      "summary": "Patricia O'Connor",
+      "backgroundColor": "sage",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "partner_calendar": {
+      "id": "partner_calendar",
+      "summary": "Jamie Jordan",
+      "backgroundColor": "tomato",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    }
+  },
+  "events": {
+    "primary_ev_001": {
+      "id": "primary_ev_001",
+      "calendarId": "primary",
+      "summary": "Morning Gym",
+      "start": "2030-02-01T07:00:00",
+      "end": "2030-02-01T08:00:00",
+      "recurrence": "weekdays"
+    },
+    "primary_ev_002": {
+      "id": "primary_ev_002",
+      "calendarId": "primary",
+      "summary": "Family Dinner",
+      "start": "2030-02-02T19:00:00",
+      "end": "2030-02-02T20:30:00",
+      "recurrence": "weekly",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "primary_ev_003": {
+      "id": "primary_ev_003",
+      "calendarId": "primary",
+      "summary": "Ski Trip",
+      "start": "2030-03-02",
+      "end": "2030-03-04"
+    },
+    "primary_ev_004": {
+      "id": "primary_ev_004",
+      "calendarId": "primary",
+      "summary": "Wedding Anniversary",
+      "start": "2030-03-10",
+      "end": "2030-03-10",
+      "visibility": "private"
+    },
+    "primary_ev_005": {
+      "id": "primary_ev_005",
+      "calendarId": "primary",
+      "summary": "NYC Trip",
+      "start": "2030-03-28",
+      "end": "2030-04-02"
+    },
+    "primary_ev_006": {
+      "id": "primary_ev_006",
+      "calendarId": "primary",
+      "summary": "Doctor Appointment",
+      "start": "2030-03-17T10:00:00",
+      "end": "2030-03-17T11:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "primary_ev_007": {
+      "id": "primary_ev_007",
+      "calendarId": "primary",
+      "summary": "Dentist Cleaning",
+      "start": "2030-02-20T16:00:00",
+      "end": "2030-02-20T16:45:00"
+    },
+    "primary_ev_008": {
+      "id": "primary_ev_008",
+      "calendarId": "primary",
+      "summary": "Lily's Birthday Party",
+      "start": "2030-03-20T15:00:00",
+      "end": "2030-03-20T18:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "primary_ev_009": {
+      "id": "primary_ev_009",
+      "calendarId": "primary",
+      "summary": "Lunch with Chris",
+      "start": "2030-03-06T12:30:00",
+      "end": "2030-03-06T13:30:00"
+    },
+    "primary_ev_010": {
+      "id": "primary_ev_010",
+      "calendarId": "primary",
+      "summary": "Productivity Webinar",
+      "start": "2030-03-12T13:00:00",
+      "end": "2030-03-12T14:30:00"
+    },
+    "primary_ev_011": {
+      "id": "primary_ev_011",
+      "calendarId": "primary",
+      "summary": "Lunch w/ Old Friend",
+      "start": "2030-02-28T12:00:00",
+      "end": "2030-02-28T13:00:00",
+      "status": "cancelled"
+    },
+    "primary_ev_012": {
+      "id": "primary_ev_012",
+      "calendarId": "primary",
+      "summary": "Conference Registration",
+      "start": "2030-03-26T09:00:00",
+      "end": "2030-03-26T09:30:00",
+      "status": "tentative"
+    },
+    "primary_ev_013": {
+      "id": "primary_ev_013",
+      "calendarId": "primary",
+      "summary": "Coffee with Friend",
+      "start": "2030-02-25T09:00:00",
+      "end": "2030-02-25T09:30:00"
+    },
+    "primary_ev_014": {
+      "id": "primary_ev_014",
+      "calendarId": "primary",
+      "summary": "Grocery Shopping",
+      "start": "2030-04-13T13:00:00",
+      "end": "2030-04-13T13:30:00"
+    },
+    "primary_ev_015": {
+      "id": "primary_ev_015",
+      "calendarId": "primary",
+      "summary": "Streaming Movie",
+      "start": "2030-02-08T10:00:00",
+      "end": "2030-02-08T10:30:00"
+    },
+    "primary_ev_016": {
+      "id": "primary_ev_016",
+      "calendarId": "primary",
+      "summary": "Budget Review",
+      "start": "2030-04-09T10:00:00",
+      "end": "2030-04-09T12:00:00"
+    },
+    "primary_ev_017": {
+      "id": "primary_ev_017",
+      "calendarId": "primary",
+      "summary": "Run 5K",
+      "start": "2030-02-25T14:00:00",
+      "end": "2030-02-25T14:30:00"
+    },
+    "primary_ev_018": {
+      "id": "primary_ev_018",
+      "calendarId": "primary",
+      "summary": "Podcast Recording",
+      "start": "2030-02-17T18:00:00",
+      "end": "2030-02-17T19:30:00"
+    },
+    "primary_ev_019": {
+      "id": "primary_ev_019",
+      "calendarId": "primary",
+      "summary": "Car Maintenance",
+      "start": "2030-03-04T09:00:00",
+      "end": "2030-03-04T10:30:00"
+    },
+    "primary_ev_020": {
+      "id": "primary_ev_020",
+      "calendarId": "primary",
+      "summary": "Photography Walk",
+      "start": "2030-02-10T08:00:00",
+      "end": "2030-02-10T08:30:00"
+    },
+    "primary_ev_021": {
+      "id": "primary_ev_021",
+      "calendarId": "primary",
+      "summary": "Volunteer Work",
+      "start": "2030-03-14T20:00:00",
+      "end": "2030-03-14T21:30:00"
+    },
+    "primary_ev_022": {
+      "id": "primary_ev_022",
+      "calendarId": "primary",
+      "summary": "Video Game Night",
+      "start": "2030-02-02T18:00:00",
+      "end": "2030-02-02T18:30:00"
+    },
+    "primary_ev_023": {
+      "id": "primary_ev_023",
+      "calendarId": "primary",
+      "summary": "Budget Review",
+      "start": "2030-03-17T08:00:00",
+      "end": "2030-03-17T09:30:00"
+    },
+    "primary_ev_024": {
+      "id": "primary_ev_024",
+      "calendarId": "primary",
+      "summary": "Volunteer Work",
+      "start": "2030-04-18T16:00:00",
+      "end": "2030-04-18T17:00:00"
+    },
+    "primary_ev_025": {
+      "id": "primary_ev_025",
+      "calendarId": "primary",
+      "summary": "Grocery Shopping",
+      "start": "2030-04-28T08:00:00",
+      "end": "2030-04-28T09:00:00"
+    },
+    "primary_ev_026": {
+      "id": "primary_ev_026",
+      "calendarId": "primary",
+      "summary": "Streaming Movie",
+      "start": "2030-03-06T08:00:00",
+      "end": "2030-03-06T08:30:00"
+    },
+    "primary_ev_027": {
+      "id": "primary_ev_027",
+      "calendarId": "primary",
+      "summary": "Video Game Night",
+      "start": "2030-03-17T11:00:00",
+      "end": "2030-03-17T12:30:00"
+    },
+    "primary_ev_028": {
+      "id": "primary_ev_028",
+      "calendarId": "primary",
+      "summary": "Volunteer Work",
+      "start": "2030-02-17T12:00:00",
+      "end": "2030-02-17T13:00:00"
+    },
+    "primary_ev_029": {
+      "id": "primary_ev_029",
+      "calendarId": "primary",
+      "summary": "Yoga Class",
+      "start": "2030-04-23T11:00:00",
+      "end": "2030-04-23T12:00:00"
+    },
+    "primary_ev_030": {
+      "id": "primary_ev_030",
+      "calendarId": "primary",
+      "summary": "Streaming Movie",
+      "start": "2030-04-06T18:00:00",
+      "end": "2030-04-06T19:00:00"
+    },
+    "primary_ev_031": {
+      "id": "primary_ev_031",
+      "calendarId": "primary",
+      "summary": "Run 5K",
+      "start": "2030-03-28T13:00:00",
+      "end": "2030-03-28T14:00:00"
+    },
+    "primary_ev_032": {
+      "id": "primary_ev_032",
+      "calendarId": "primary",
+      "summary": "Grocery Shopping",
+      "start": "2030-04-25T12:00:00",
+      "end": "2030-04-25T13:00:00"
+    },
+    "primary_ev_033": {
+      "id": "primary_ev_033",
+      "calendarId": "primary",
+      "summary": "Cook New Recipe",
+      "start": "2030-02-01T19:00:00",
+      "end": "2030-02-01T21:00:00"
+    },
+    "primary_ev_034": {
+      "id": "primary_ev_034",
+      "calendarId": "primary",
+      "summary": "Car Maintenance",
+      "start": "2030-03-03T08:00:00",
+      "end": "2030-03-03T09:30:00"
+    },
+    "primary_ev_035": {
+      "id": "primary_ev_035",
+      "calendarId": "primary",
+      "summary": "Meal Prep",
+      "start": "2030-02-24T17:00:00",
+      "end": "2030-02-24T19:00:00"
+    },
+    "primary_ev_036": {
+      "id": "primary_ev_036",
+      "calendarId": "primary",
+      "summary": "Call Parents",
+      "start": "2030-04-20T14:00:00",
+      "end": "2030-04-20T15:30:00"
+    },
+    "primary_ev_037": {
+      "id": "primary_ev_037",
+      "calendarId": "primary",
+      "summary": "Budget Review",
+      "start": "2030-02-14T10:00:00",
+      "end": "2030-02-14T11:30:00"
+    },
+    "primary_ev_038": {
+      "id": "primary_ev_038",
+      "calendarId": "primary",
+      "summary": "Photography Walk",
+      "start": "2030-04-12T13:00:00",
+      "end": "2030-04-12T14:30:00"
+    },
+    "primary_ev_039": {
+      "id": "primary_ev_039",
+      "calendarId": "primary",
+      "summary": "Laundry",
+      "start": "2030-02-25T09:00:00",
+      "end": "2030-02-25T11:00:00"
+    },
+    "primary_ev_040": {
+      "id": "primary_ev_040",
+      "calendarId": "primary",
+      "summary": "Grocery Shopping",
+      "start": "2030-02-08T19:00:00",
+      "end": "2030-02-08T19:30:00"
+    },
+    "primary_ev_041": {
+      "id": "primary_ev_041",
+      "calendarId": "primary",
+      "summary": "Garden Work",
+      "start": "2030-02-16T17:00:00",
+      "end": "2030-02-16T19:00:00"
+    },
+    "primary_ev_042": {
+      "id": "primary_ev_042",
+      "calendarId": "primary",
+      "summary": "Photography Walk",
+      "start": "2030-04-14T08:00:00",
+      "end": "2030-04-14T10:00:00"
+    },
+    "primary_ev_043": {
+      "id": "primary_ev_043",
+      "calendarId": "primary",
+      "summary": "Laundry",
+      "start": "2030-04-14T14:00:00",
+      "end": "2030-04-14T15:30:00"
+    },
+    "primary_ev_044": {
+      "id": "primary_ev_044",
+      "calendarId": "primary",
+      "summary": "Read Book",
+      "start": "2030-04-08T20:00:00",
+      "end": "2030-04-08T20:30:00"
+    },
+    "primary_ev_045": {
+      "id": "primary_ev_045",
+      "calendarId": "primary",
+      "summary": "Budget Review",
+      "start": "2030-04-25T21:00:00",
+      "end": "2030-04-25T22:30:00"
+    },
+    "primary_ev_046": {
+      "id": "primary_ev_046",
+      "calendarId": "primary",
+      "summary": "Coffee with Friend",
+      "start": "2030-04-20T12:00:00",
+      "end": "2030-04-20T13:30:00"
+    },
+    "primary_ev_047": {
+      "id": "primary_ev_047",
+      "calendarId": "primary",
+      "summary": "Video Game Night",
+      "start": "2030-03-24T09:00:00",
+      "end": "2030-03-24T09:30:00"
+    },
+    "primary_ev_048": {
+      "id": "primary_ev_048",
+      "calendarId": "primary",
+      "summary": "Garden Work",
+      "start": "2030-03-02T15:00:00",
+      "end": "2030-03-02T15:30:00"
+    },
+    "primary_ev_049": {
+      "id": "primary_ev_049",
+      "calendarId": "primary",
+      "summary": "Laundry",
+      "start": "2030-04-18T11:00:00",
+      "end": "2030-04-18T12:00:00"
+    },
+    "primary_ev_050": {
+      "id": "primary_ev_050",
+      "calendarId": "primary",
+      "summary": "Garden Work",
+      "start": "2030-02-16T12:00:00",
+      "end": "2030-02-16T12:30:00"
+    },
+    "work_ev_001": {
+      "id": "work_ev_001",
+      "calendarId": "work",
+      "summary": "Daily Standup",
+      "start": "2030-02-01T09:30:00",
+      "end": "2030-02-01T09:45:00",
+      "recurrence": "weekdays",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_002": {
+      "id": "work_ev_002",
+      "calendarId": "work",
+      "summary": "Weekly Team Sync",
+      "start": "2030-02-05T10:00:00",
+      "end": "2030-02-05T11:00:00",
+      "recurrence": "weekly",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_003": {
+      "id": "work_ev_003",
+      "calendarId": "work",
+      "summary": "Monthly All-Hands",
+      "start": "2030-02-12T11:00:00",
+      "end": "2030-02-12T12:00:00",
+      "recurrence": "monthly",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "conferenceData": {
+        "conferenceSolution": {
+          "key": {
+            "type": "hangoutsMeet"
+          },
+          "name": "Google Meet",
+          "iconUri": "https://meet.google.com/static/images/meet_googlemeet_2020q4_64dp.png"
+        },
+        "conferenceId": "allhands203002"
+      }
+    },
+    "work_ev_004": {
+      "id": "work_ev_004",
+      "calendarId": "work",
+      "summary": "Sprint Planning",
+      "start": "2030-03-01T13:00:00",
+      "end": "2030-03-01T15:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_005": {
+      "id": "work_ev_005",
+      "calendarId": "work",
+      "summary": "Sprint Review",
+      "start": "2030-03-15T14:00:00",
+      "end": "2030-03-15T15:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        }
+      ],
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "email",
+            "minutes": 60
+          },
+          {
+            "method": "popup",
+            "minutes": 10
+          }
+        ]
+      }
+    },
+    "work_ev_006": {
+      "id": "work_ev_006",
+      "calendarId": "work",
+      "summary": "Stakeholder Demo",
+      "start": "2030-03-25T11:00:00",
+      "end": "2030-03-25T12:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_007": {
+      "id": "work_ev_007",
+      "calendarId": "work",
+      "summary": "Sprint Retrospective",
+      "start": "2030-03-29T15:00:00",
+      "end": "2030-03-29T16:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_008": {
+      "id": "work_ev_008",
+      "calendarId": "work",
+      "summary": "Design Review",
+      "start": "2030-03-18T16:00:00",
+      "end": "2030-03-18T16:45:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_009": {
+      "id": "work_ev_009",
+      "calendarId": "work",
+      "summary": "1:1 Taylor",
+      "start": "2030-03-04T11:30:00",
+      "end": "2030-03-04T12:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_010": {
+      "id": "work_ev_010",
+      "calendarId": "work",
+      "summary": "1:1 Jordan",
+      "start": "2030-03-04T12:00:00",
+      "end": "2030-03-04T12:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_011": {
+      "id": "work_ev_011",
+      "calendarId": "work",
+      "summary": "1:1 Sam",
+      "start": "2030-03-04T12:30:00",
+      "end": "2030-03-04T13:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_012": {
+      "id": "work_ev_012",
+      "calendarId": "work",
+      "summary": "QA Sync",
+      "start": "2030-03-05T15:30:00",
+      "end": "2030-03-05T16:15:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_013": {
+      "id": "work_ev_013",
+      "calendarId": "work",
+      "summary": "Leadership Update",
+      "start": "2030-03-22T10:30:00",
+      "end": "2030-03-22T11:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_014": {
+      "id": "work_ev_014",
+      "calendarId": "work",
+      "summary": "Feature Freeze",
+      "start": "2030-03-30T23:59:00",
+      "end": "2030-03-31T00:00:00",
+      "attendees": []
+    },
+    "work_ev_015": {
+      "id": "work_ev_015",
+      "calendarId": "work",
+      "summary": "Team Offsite",
+      "start": "2030-02-24T09:00:00",
+      "end": "2030-02-24T17:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "tentative"
+        }
+      ],
+      "status": "cancelled"
+    },
+    "work_ev_016": {
+      "id": "work_ev_016",
+      "calendarId": "work",
+      "summary": "Budget Discussion",
+      "start": "2030-03-27T14:00:00",
+      "end": "2030-03-27T15:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "status": "tentative"
+    },
+    "work_ev_017": {
+      "id": "work_ev_017",
+      "calendarId": "work",
+      "summary": "Doc Update",
+      "start": "2030-04-13T16:00:00",
+      "end": "2030-04-13T17:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_018": {
+      "id": "work_ev_018",
+      "calendarId": "work",
+      "summary": "API Review",
+      "start": "2030-04-28T18:00:00",
+      "end": "2030-04-28T18:30:00",
+      "attendees": []
+    },
+    "work_ev_019": {
+      "id": "work_ev_019",
+      "calendarId": "work",
+      "summary": "Code Walkthrough",
+      "start": "2030-02-01T13:00:00",
+      "end": "2030-02-01T14:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "needsAction"
+        }
+      ]
+    },
+    "work_ev_020": {
+      "id": "work_ev_020",
+      "calendarId": "work",
+      "summary": "Pair Programming",
+      "start": "2030-02-24T16:00:00",
+      "end": "2030-02-24T17:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_021": {
+      "id": "work_ev_021",
+      "calendarId": "work",
+      "summary": "Metrics Review",
+      "start": "2030-04-22T14:00:00",
+      "end": "2030-04-22T14:45:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_022": {
+      "id": "work_ev_022",
+      "calendarId": "work",
+      "summary": "Doc Update",
+      "start": "2030-02-10T11:00:00",
+      "end": "2030-02-10T11:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_023": {
+      "id": "work_ev_023",
+      "calendarId": "work",
+      "summary": "Code Walkthrough",
+      "start": "2030-03-25T16:00:00",
+      "end": "2030-03-25T16:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_024": {
+      "id": "work_ev_024",
+      "calendarId": "work",
+      "summary": "Pair Programming",
+      "start": "2030-03-20T08:00:00",
+      "end": "2030-03-20T08:45:00",
+      "attendees": []
+    },
+    "work_ev_025": {
+      "id": "work_ev_025",
+      "calendarId": "work",
+      "summary": "OKR Planning",
+      "start": "2030-03-18T12:00:00",
+      "end": "2030-03-18T12:45:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_026": {
+      "id": "work_ev_026",
+      "calendarId": "work",
+      "summary": "Launch Checklist Review",
+      "start": "2030-02-24T08:00:00",
+      "end": "2030-02-24T09:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_027": {
+      "id": "work_ev_027",
+      "calendarId": "work",
+      "summary": "Launch Checklist Review",
+      "start": "2030-02-20T09:00:00",
+      "end": "2030-02-20T09:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_028": {
+      "id": "work_ev_028",
+      "calendarId": "work",
+      "summary": "Launch Checklist Review",
+      "start": "2030-04-10T11:00:00",
+      "end": "2030-04-10T12:00:00",
+      "attendees": []
+    },
+    "work_ev_029": {
+      "id": "work_ev_029",
+      "calendarId": "work",
+      "summary": "Security Review",
+      "start": "2030-04-17T09:00:00",
+      "end": "2030-04-17T10:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_030": {
+      "id": "work_ev_030",
+      "calendarId": "work",
+      "summary": "User Research Sync",
+      "start": "2030-03-19T10:00:00",
+      "end": "2030-03-19T10:45:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_031": {
+      "id": "work_ev_031",
+      "calendarId": "work",
+      "summary": "Doc Update",
+      "start": "2030-02-06T16:00:00",
+      "end": "2030-02-06T17:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_032": {
+      "id": "work_ev_032",
+      "calendarId": "work",
+      "summary": "Pair Programming",
+      "start": "2030-03-16T12:00:00",
+      "end": "2030-03-16T12:45:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jamie.jordan@example.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_033": {
+      "id": "work_ev_033",
+      "calendarId": "work",
+      "summary": "Cross-team Sync",
+      "start": "2030-02-11T09:00:00",
+      "end": "2030-02-11T09:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "declined"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_034": {
+      "id": "work_ev_034",
+      "calendarId": "work",
+      "summary": "User Research Sync",
+      "start": "2030-02-23T18:00:00",
+      "end": "2030-02-23T19:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "patricia.oconnor@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_035": {
+      "id": "work_ev_035",
+      "calendarId": "work",
+      "summary": "Pair Programming",
+      "start": "2030-01-28T13:00:00",
+      "end": "2030-01-28T14:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work_ev_036": {
+      "id": "work_ev_036",
+      "calendarId": "work",
+      "summary": "Pair Programming",
+      "start": "2030-02-11T09:00:00",
+      "end": "2030-02-11T10:00:00",
+      "attendees": []
+    },
+    "work_ev_037": {
+      "id": "work_ev_037",
+      "calendarId": "work",
+      "summary": "Cross-team Sync",
+      "start": "2030-03-16T17:00:00",
+      "end": "2030-03-16T17:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "sam.lee@google.com",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jordan.patel@google.com",
+          "responseStatus": "tentative"
+        }
+      ]
+    },
+    "work_ev_038": {
+      "id": "work_ev_038",
+      "calendarId": "work",
+      "summary": "Doc Update",
+      "start": "2030-02-23T18:00:00",
+      "end": "2030-02-23T19:00:00",
+      "attendees": []
+    },
+    "work_ev_039": {
+      "id": "work_ev_039",
+      "calendarId": "work",
+      "summary": "Security Review",
+      "start": "2030-03-14T16:00:00",
+      "end": "2030-03-14T17:00:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "work_ev_040": {
+      "id": "work_ev_040",
+      "calendarId": "work",
+      "summary": "API Review",
+      "start": "2030-02-19T14:00:00",
+      "end": "2030-02-19T14:30:00",
+      "attendees": [
+        {
+          "email": "alex.jordan@google.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "morgan.davis@google.com",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "taylor.chen@google.com",
+          "responseStatus": "declined"
+        }
+      ]
+    },
+    "designer_cal_ev_001": {
+      "id": "designer_cal_ev_001",
+      "calendarId": "designer_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "designer_cal_ev_002": {
+      "id": "designer_cal_ev_002",
+      "calendarId": "designer_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "designer_cal_ev_003": {
+      "id": "designer_cal_ev_003",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Gym",
+      "start": "2030-02-10T13:00:00",
+      "end": "2030-02-10T15:00:00"
+    },
+    "designer_cal_ev_004": {
+      "id": "designer_cal_ev_004",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Project Work",
+      "start": "2030-03-27T12:00:00",
+      "end": "2030-03-27T13:00:00"
+    },
+    "designer_cal_ev_005": {
+      "id": "designer_cal_ev_005",
+      "calendarId": "designer_calendar",
+      "summary": "Project Work",
+      "start": "2030-03-20T12:00:00",
+      "end": "2030-03-20T12:30:00"
+    },
+    "designer_cal_ev_006": {
+      "id": "designer_cal_ev_006",
+      "calendarId": "designer_calendar",
+      "summary": "Training Course",
+      "start": "2030-04-20",
+      "end": "2030-04-20"
+    },
+    "designer_cal_ev_007": {
+      "id": "designer_cal_ev_007",
+      "calendarId": "designer_calendar",
+      "summary": "Gym",
+      "start": "2030-04-06T12:00:00",
+      "end": "2030-04-06T12:30:00"
+    },
+    "designer_cal_ev_008": {
+      "id": "designer_cal_ev_008",
+      "calendarId": "designer_calendar",
+      "summary": "Sick Day",
+      "start": "2030-04-12",
+      "end": "2030-04-12",
+      "status": "tentative"
+    },
+    "designer_cal_ev_009": {
+      "id": "designer_cal_ev_009",
+      "calendarId": "designer_calendar",
+      "summary": "Reading",
+      "start": "2030-03-13T18:00:00",
+      "end": "2030-03-13T20:00:00"
+    },
+    "designer_cal_ev_010": {
+      "id": "designer_cal_ev_010",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-03-18T16:00:00",
+      "end": "2030-03-18T17:30:00"
+    },
+    "designer_cal_ev_011": {
+      "id": "designer_cal_ev_011",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Call Family",
+      "start": "2030-04-04T19:00:00",
+      "end": "2030-04-04T20:00:00"
+    },
+    "designer_cal_ev_012": {
+      "id": "designer_cal_ev_012",
+      "calendarId": "designer_calendar",
+      "summary": "Sick Day",
+      "start": "2030-04-23",
+      "end": "2030-04-23"
+    },
+    "designer_cal_ev_013": {
+      "id": "designer_cal_ev_013",
+      "calendarId": "designer_calendar",
+      "summary": "Project Work",
+      "start": "2030-02-12T18:00:00",
+      "end": "2030-02-12T19:30:00"
+    },
+    "designer_cal_ev_014": {
+      "id": "designer_cal_ev_014",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Call Family",
+      "start": "2030-04-27T11:00:00",
+      "end": "2030-04-27T12:00:00"
+    },
+    "designer_cal_ev_015": {
+      "id": "designer_cal_ev_015",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-03-17T17:00:00",
+      "end": "2030-03-17T18:30:00"
+    },
+    "designer_cal_ev_016": {
+      "id": "designer_cal_ev_016",
+      "calendarId": "designer_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-03-07T11:00:00",
+      "end": "2030-03-07T13:00:00"
+    },
+    "designer_cal_ev_017": {
+      "id": "designer_cal_ev_017",
+      "calendarId": "designer_calendar",
+      "summary": "Shopping",
+      "start": "2030-03-10T14:00:00",
+      "end": "2030-03-10T16:00:00"
+    },
+    "designer_cal_ev_018": {
+      "id": "designer_cal_ev_018",
+      "calendarId": "designer_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-02-18T17:00:00",
+      "end": "2030-02-18T18:30:00"
+    },
+    "designer_cal_ev_019": {
+      "id": "designer_cal_ev_019",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-03-11T08:00:00",
+      "end": "2030-03-11T09:30:00"
+    },
+    "designer_cal_ev_020": {
+      "id": "designer_cal_ev_020",
+      "calendarId": "designer_calendar",
+      "summary": "Vacation Day",
+      "start": "2030-01-31",
+      "end": "2030-01-31"
+    },
+    "designer_cal_ev_021": {
+      "id": "designer_cal_ev_021",
+      "calendarId": "designer_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-06T14:00:00",
+      "end": "2030-02-06T15:00:00"
+    },
+    "designer_cal_ev_022": {
+      "id": "designer_cal_ev_022",
+      "calendarId": "designer_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-03-20T10:00:00",
+      "end": "2030-03-20T10:30:00"
+    },
+    "designer_cal_ev_023": {
+      "id": "designer_cal_ev_023",
+      "creatorId": "designer",
+      "calendarId": "designer_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-10T19:00:00",
+      "end": "2030-02-10T20:00:00"
+    },
+    "designer_cal_ev_024": {
+      "id": "designer_cal_ev_024",
+      "calendarId": "designer_calendar",
+      "summary": "Gym",
+      "start": "2030-04-04T14:00:00",
+      "end": "2030-04-04T15:00:00"
+    },
+    "designer_cal_ev_025": {
+      "id": "designer_cal_ev_025",
+      "calendarId": "designer_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-02-14",
+      "end": "2030-02-14"
+    },
+    "dev1_cal_ev_001": {
+      "id": "dev1_cal_ev_001",
+      "calendarId": "dev1_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "dev1_cal_ev_002": {
+      "id": "dev1_cal_ev_002",
+      "calendarId": "dev1_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "dev1_cal_ev_003": {
+      "id": "dev1_cal_ev_003",
+      "calendarId": "dev1_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-14T12:00:00",
+      "end": "2030-04-14T14:00:00"
+    },
+    "dev1_cal_ev_004": {
+      "id": "dev1_cal_ev_004",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Shopping",
+      "start": "2030-02-17T18:00:00",
+      "end": "2030-02-17T20:00:00"
+    },
+    "dev1_cal_ev_005": {
+      "id": "dev1_cal_ev_005",
+      "calendarId": "dev1_calendar",
+      "summary": "Sick Day",
+      "start": "2030-04-19",
+      "end": "2030-04-19"
+    },
+    "dev1_cal_ev_006": {
+      "id": "dev1_cal_ev_006",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Project Work",
+      "start": "2030-04-18T10:00:00",
+      "end": "2030-04-18T12:00:00"
+    },
+    "dev1_cal_ev_007": {
+      "id": "dev1_cal_ev_007",
+      "calendarId": "dev1_calendar",
+      "summary": "Sick Day",
+      "start": "2030-03-03",
+      "end": "2030-03-03"
+    },
+    "dev1_cal_ev_008": {
+      "id": "dev1_cal_ev_008",
+      "calendarId": "dev1_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-02-14T09:00:00",
+      "end": "2030-02-14T11:00:00"
+    },
+    "dev1_cal_ev_009": {
+      "id": "dev1_cal_ev_009",
+      "calendarId": "dev1_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-05T13:00:00",
+      "end": "2030-02-05T14:30:00"
+    },
+    "dev1_cal_ev_010": {
+      "id": "dev1_cal_ev_010",
+      "calendarId": "dev1_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-23T13:00:00",
+      "end": "2030-02-23T13:30:00"
+    },
+    "dev1_cal_ev_011": {
+      "id": "dev1_cal_ev_011",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Gym",
+      "start": "2030-03-17T14:00:00",
+      "end": "2030-03-17T15:30:00"
+    },
+    "dev1_cal_ev_012": {
+      "id": "dev1_cal_ev_012",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Call Family",
+      "start": "2030-03-22T15:00:00",
+      "end": "2030-03-22T16:00:00"
+    },
+    "dev1_cal_ev_013": {
+      "id": "dev1_cal_ev_013",
+      "calendarId": "dev1_calendar",
+      "summary": "Vacation Day",
+      "start": "2030-03-31",
+      "end": "2030-03-31"
+    },
+    "dev1_cal_ev_014": {
+      "id": "dev1_cal_ev_014",
+      "calendarId": "dev1_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-03-20T18:00:00",
+      "end": "2030-03-20T20:00:00"
+    },
+    "dev1_cal_ev_015": {
+      "id": "dev1_cal_ev_015",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-04-06T07:00:00",
+      "end": "2030-04-06T07:30:00"
+    },
+    "dev1_cal_ev_016": {
+      "id": "dev1_cal_ev_016",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Gym",
+      "start": "2030-03-28T09:00:00",
+      "end": "2030-03-28T10:30:00"
+    },
+    "dev1_cal_ev_017": {
+      "id": "dev1_cal_ev_017",
+      "calendarId": "dev1_calendar",
+      "summary": "Sick Day",
+      "start": "2030-03-10",
+      "end": "2030-03-10"
+    },
+    "dev1_cal_ev_018": {
+      "id": "dev1_cal_ev_018",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-03-22T11:00:00",
+      "end": "2030-03-22T13:00:00"
+    },
+    "dev1_cal_ev_019": {
+      "id": "dev1_cal_ev_019",
+      "calendarId": "dev1_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-03-13T10:00:00",
+      "end": "2030-03-13T10:30:00"
+    },
+    "dev1_cal_ev_020": {
+      "id": "dev1_cal_ev_020",
+      "creatorId": "dev1",
+      "calendarId": "dev1_calendar",
+      "summary": "Online Course",
+      "start": "2030-02-22T07:00:00",
+      "end": "2030-02-22T08:00:00"
+    },
+    "dev1_cal_ev_021": {
+      "id": "dev1_cal_ev_021",
+      "calendarId": "dev1_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-02-11T16:00:00",
+      "end": "2030-02-11T18:00:00"
+    },
+    "dev1_cal_ev_022": {
+      "id": "dev1_cal_ev_022",
+      "calendarId": "dev1_calendar",
+      "summary": "Online Course",
+      "start": "2030-02-18T16:00:00",
+      "end": "2030-02-18T16:30:00"
+    },
+    "dev1_cal_ev_023": {
+      "id": "dev1_cal_ev_023",
+      "calendarId": "dev1_calendar",
+      "summary": "Vacation Day",
+      "start": "2030-03-08",
+      "end": "2030-03-08"
+    },
+    "dev1_cal_ev_024": {
+      "id": "dev1_cal_ev_024",
+      "calendarId": "dev1_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-04-11T17:00:00",
+      "end": "2030-04-11T19:00:00"
+    },
+    "dev1_cal_ev_025": {
+      "id": "dev1_cal_ev_025",
+      "calendarId": "dev1_calendar",
+      "summary": "Conference",
+      "start": "2030-04-13",
+      "end": "2030-04-13"
+    },
+    "dev2_cal_ev_001": {
+      "id": "dev2_cal_ev_001",
+      "calendarId": "dev2_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "dev2_cal_ev_002": {
+      "id": "dev2_cal_ev_002",
+      "calendarId": "dev2_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "dev2_cal_ev_003": {
+      "id": "dev2_cal_ev_003",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-04-25T16:00:00",
+      "end": "2030-04-25T16:30:00"
+    },
+    "dev2_cal_ev_004": {
+      "id": "dev2_cal_ev_004",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Call Family",
+      "start": "2030-03-16T08:00:00",
+      "end": "2030-03-16T09:30:00"
+    },
+    "dev2_cal_ev_005": {
+      "id": "dev2_cal_ev_005",
+      "calendarId": "dev2_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-03-31T08:00:00",
+      "end": "2030-03-31T09:30:00"
+    },
+    "dev2_cal_ev_006": {
+      "id": "dev2_cal_ev_006",
+      "calendarId": "dev2_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-04-28T09:00:00",
+      "end": "2030-04-28T10:00:00"
+    },
+    "dev2_cal_ev_007": {
+      "id": "dev2_cal_ev_007",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Call Family",
+      "start": "2030-03-03T16:00:00",
+      "end": "2030-03-03T18:00:00"
+    },
+    "dev2_cal_ev_008": {
+      "id": "dev2_cal_ev_008",
+      "calendarId": "dev2_calendar",
+      "summary": "Reading",
+      "start": "2030-04-13T11:00:00",
+      "end": "2030-04-13T12:00:00"
+    },
+    "dev2_cal_ev_009": {
+      "id": "dev2_cal_ev_009",
+      "calendarId": "dev2_calendar",
+      "summary": "Conference",
+      "start": "2030-03-26",
+      "end": "2030-03-26"
+    },
+    "dev2_cal_ev_010": {
+      "id": "dev2_cal_ev_010",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Reading",
+      "start": "2030-04-23T13:00:00",
+      "end": "2030-04-23T13:30:00"
+    },
+    "dev2_cal_ev_011": {
+      "id": "dev2_cal_ev_011",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Reading",
+      "start": "2030-03-31T10:00:00",
+      "end": "2030-03-31T11:30:00"
+    },
+    "dev2_cal_ev_012": {
+      "id": "dev2_cal_ev_012",
+      "calendarId": "dev2_calendar",
+      "summary": "Call Family",
+      "start": "2030-04-27T11:00:00",
+      "end": "2030-04-27T11:30:00"
+    },
+    "dev2_cal_ev_013": {
+      "id": "dev2_cal_ev_013",
+      "calendarId": "dev2_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-02-27",
+      "end": "2030-02-27"
+    },
+    "dev2_cal_ev_014": {
+      "id": "dev2_cal_ev_014",
+      "calendarId": "dev2_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-26T14:00:00",
+      "end": "2030-04-26T16:00:00"
+    },
+    "dev2_cal_ev_015": {
+      "id": "dev2_cal_ev_015",
+      "calendarId": "dev2_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-02-25",
+      "end": "2030-02-25"
+    },
+    "dev2_cal_ev_016": {
+      "id": "dev2_cal_ev_016",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-12T12:00:00",
+      "end": "2030-04-12T13:30:00"
+    },
+    "dev2_cal_ev_017": {
+      "id": "dev2_cal_ev_017",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Shopping",
+      "start": "2030-03-11T12:00:00",
+      "end": "2030-03-11T13:30:00"
+    },
+    "dev2_cal_ev_018": {
+      "id": "dev2_cal_ev_018",
+      "calendarId": "dev2_calendar",
+      "summary": "Sick Day",
+      "start": "2030-02-21",
+      "end": "2030-02-21"
+    },
+    "dev2_cal_ev_019": {
+      "id": "dev2_cal_ev_019",
+      "calendarId": "dev2_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-04-26T09:00:00",
+      "end": "2030-04-26T10:00:00"
+    },
+    "dev2_cal_ev_020": {
+      "id": "dev2_cal_ev_020",
+      "calendarId": "dev2_calendar",
+      "summary": "Training Course",
+      "start": "2030-04-13",
+      "end": "2030-04-13"
+    },
+    "dev2_cal_ev_021": {
+      "id": "dev2_cal_ev_021",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-02-21T11:00:00",
+      "end": "2030-02-21T12:30:00"
+    },
+    "dev2_cal_ev_022": {
+      "id": "dev2_cal_ev_022",
+      "calendarId": "dev2_calendar",
+      "summary": "Conference",
+      "start": "2030-04-06",
+      "end": "2030-04-06"
+    },
+    "dev2_cal_ev_023": {
+      "id": "dev2_cal_ev_023",
+      "creatorId": "dev2",
+      "calendarId": "dev2_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-04-08T11:00:00",
+      "end": "2030-04-08T13:00:00"
+    },
+    "dev2_cal_ev_024": {
+      "id": "dev2_cal_ev_024",
+      "calendarId": "dev2_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-03-05",
+      "end": "2030-03-05"
+    },
+    "dev2_cal_ev_025": {
+      "id": "dev2_cal_ev_025",
+      "calendarId": "dev2_calendar",
+      "summary": "Shopping",
+      "start": "2030-02-03T11:00:00",
+      "end": "2030-02-03T11:30:00"
+    },
+    "qa_cal_ev_001": {
+      "id": "qa_cal_ev_001",
+      "calendarId": "qa_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "qa_cal_ev_002": {
+      "id": "qa_cal_ev_002",
+      "calendarId": "qa_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "qa_cal_ev_003": {
+      "id": "qa_cal_ev_003",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Gym",
+      "start": "2030-02-06T16:00:00",
+      "end": "2030-02-06T17:00:00"
+    },
+    "qa_cal_ev_004": {
+      "id": "qa_cal_ev_004",
+      "calendarId": "qa_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-03-07T08:00:00",
+      "end": "2030-03-07T08:30:00"
+    },
+    "qa_cal_ev_005": {
+      "id": "qa_cal_ev_005",
+      "calendarId": "qa_calendar",
+      "summary": "Online Course",
+      "start": "2030-04-14T19:00:00",
+      "end": "2030-04-14T20:00:00"
+    },
+    "qa_cal_ev_006": {
+      "id": "qa_cal_ev_006",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Online Course",
+      "start": "2030-03-25T11:00:00",
+      "end": "2030-03-25T13:00:00"
+    },
+    "qa_cal_ev_007": {
+      "id": "qa_cal_ev_007",
+      "calendarId": "qa_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-04-16T18:00:00",
+      "end": "2030-04-16T19:00:00"
+    },
+    "qa_cal_ev_008": {
+      "id": "qa_cal_ev_008",
+      "calendarId": "qa_calendar",
+      "summary": "Conference",
+      "start": "2030-02-07",
+      "end": "2030-02-07"
+    },
+    "qa_cal_ev_009": {
+      "id": "qa_cal_ev_009",
+      "calendarId": "qa_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-17T07:00:00",
+      "end": "2030-02-17T09:00:00"
+    },
+    "qa_cal_ev_010": {
+      "id": "qa_cal_ev_010",
+      "calendarId": "qa_calendar",
+      "summary": "Project Work",
+      "start": "2030-02-01T10:00:00",
+      "end": "2030-02-01T11:30:00"
+    },
+    "qa_cal_ev_011": {
+      "id": "qa_cal_ev_011",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Project Work",
+      "start": "2030-04-25T10:00:00",
+      "end": "2030-04-25T11:00:00"
+    },
+    "qa_cal_ev_012": {
+      "id": "qa_cal_ev_012",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Project Work",
+      "start": "2030-04-20T09:00:00",
+      "end": "2030-04-20T10:00:00"
+    },
+    "qa_cal_ev_013": {
+      "id": "qa_cal_ev_013",
+      "calendarId": "qa_calendar",
+      "summary": "Training Course",
+      "start": "2030-03-08",
+      "end": "2030-03-08"
+    },
+    "qa_cal_ev_014": {
+      "id": "qa_cal_ev_014",
+      "calendarId": "qa_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-03-05T14:00:00",
+      "end": "2030-03-05T16:00:00"
+    },
+    "qa_cal_ev_015": {
+      "id": "qa_cal_ev_015",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Call Family",
+      "start": "2030-03-03T15:00:00",
+      "end": "2030-03-03T17:00:00"
+    },
+    "qa_cal_ev_016": {
+      "id": "qa_cal_ev_016",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Reading",
+      "start": "2030-03-24T18:00:00",
+      "end": "2030-03-24T19:30:00"
+    },
+    "qa_cal_ev_017": {
+      "id": "qa_cal_ev_017",
+      "calendarId": "qa_calendar",
+      "summary": "Training Course",
+      "start": "2030-04-24",
+      "end": "2030-04-24"
+    },
+    "qa_cal_ev_018": {
+      "id": "qa_cal_ev_018",
+      "calendarId": "qa_calendar",
+      "summary": "Sick Day",
+      "start": "2030-04-24",
+      "end": "2030-04-24"
+    },
+    "qa_cal_ev_019": {
+      "id": "qa_cal_ev_019",
+      "calendarId": "qa_calendar",
+      "summary": "Call Family",
+      "start": "2030-02-19T14:00:00",
+      "end": "2030-02-19T16:00:00"
+    },
+    "qa_cal_ev_020": {
+      "id": "qa_cal_ev_020",
+      "calendarId": "qa_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-04-12",
+      "end": "2030-04-12"
+    },
+    "qa_cal_ev_021": {
+      "id": "qa_cal_ev_021",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Reading",
+      "start": "2030-02-08T14:00:00",
+      "end": "2030-02-08T16:00:00"
+    },
+    "qa_cal_ev_022": {
+      "id": "qa_cal_ev_022",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-17T12:00:00",
+      "end": "2030-02-17T14:00:00"
+    },
+    "qa_cal_ev_023": {
+      "id": "qa_cal_ev_023",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-08T07:00:00",
+      "end": "2030-04-08T07:30:00"
+    },
+    "qa_cal_ev_024": {
+      "id": "qa_cal_ev_024",
+      "creatorId": "qa",
+      "calendarId": "qa_calendar",
+      "summary": "Gym",
+      "start": "2030-03-20T15:00:00",
+      "end": "2030-03-20T17:00:00"
+    },
+    "qa_cal_ev_025": {
+      "id": "qa_cal_ev_025",
+      "calendarId": "qa_calendar",
+      "summary": "Training Course",
+      "start": "2030-03-15",
+      "end": "2030-03-15"
+    },
+    "vp_cal_ev_001": {
+      "id": "vp_cal_ev_001",
+      "calendarId": "vp_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "vp_cal_ev_002": {
+      "id": "vp_cal_ev_002",
+      "calendarId": "vp_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "vp_cal_ev_003": {
+      "id": "vp_cal_ev_003",
+      "calendarId": "vp_calendar",
+      "summary": "Project Work",
+      "start": "2030-02-03T10:00:00",
+      "end": "2030-02-03T11:00:00"
+    },
+    "vp_cal_ev_004": {
+      "id": "vp_cal_ev_004",
+      "calendarId": "vp_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-04-27T14:00:00",
+      "end": "2030-04-27T14:30:00"
+    },
+    "vp_cal_ev_005": {
+      "id": "vp_cal_ev_005",
+      "calendarId": "vp_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-02-27T18:00:00",
+      "end": "2030-02-27T19:30:00"
+    },
+    "vp_cal_ev_006": {
+      "id": "vp_cal_ev_006",
+      "calendarId": "vp_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-02-08T10:00:00",
+      "end": "2030-02-08T12:00:00"
+    },
+    "vp_cal_ev_007": {
+      "id": "vp_cal_ev_007",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Project Work",
+      "start": "2030-02-16T14:00:00",
+      "end": "2030-02-16T15:30:00"
+    },
+    "vp_cal_ev_008": {
+      "id": "vp_cal_ev_008",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-03-29T10:00:00",
+      "end": "2030-03-29T11:00:00"
+    },
+    "vp_cal_ev_009": {
+      "id": "vp_cal_ev_009",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-04-03T18:00:00",
+      "end": "2030-04-03T18:30:00"
+    },
+    "vp_cal_ev_010": {
+      "id": "vp_cal_ev_010",
+      "calendarId": "vp_calendar",
+      "summary": "Call Family",
+      "start": "2030-03-22T12:00:00",
+      "end": "2030-03-22T13:30:00"
+    },
+    "vp_cal_ev_011": {
+      "id": "vp_cal_ev_011",
+      "calendarId": "vp_calendar",
+      "summary": "Training Course",
+      "start": "2030-03-07",
+      "end": "2030-03-07"
+    },
+    "vp_cal_ev_012": {
+      "id": "vp_cal_ev_012",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Call Family",
+      "start": "2030-02-16T14:00:00",
+      "end": "2030-02-16T16:00:00"
+    },
+    "vp_cal_ev_013": {
+      "id": "vp_cal_ev_013",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-07T13:00:00",
+      "end": "2030-04-07T14:30:00"
+    },
+    "vp_cal_ev_014": {
+      "id": "vp_cal_ev_014",
+      "calendarId": "vp_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-27T16:00:00",
+      "end": "2030-02-27T17:00:00"
+    },
+    "vp_cal_ev_015": {
+      "id": "vp_cal_ev_015",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-03-09T18:00:00",
+      "end": "2030-03-09T20:00:00"
+    },
+    "vp_cal_ev_016": {
+      "id": "vp_cal_ev_016",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-21T09:00:00",
+      "end": "2030-04-21T09:30:00"
+    },
+    "vp_cal_ev_017": {
+      "id": "vp_cal_ev_017",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-03-11T08:00:00",
+      "end": "2030-03-11T08:30:00"
+    },
+    "vp_cal_ev_018": {
+      "id": "vp_cal_ev_018",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-02-15T13:00:00",
+      "end": "2030-02-15T13:30:00"
+    },
+    "vp_cal_ev_019": {
+      "id": "vp_cal_ev_019",
+      "calendarId": "vp_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-03-12T16:00:00",
+      "end": "2030-03-12T16:30:00"
+    },
+    "vp_cal_ev_020": {
+      "id": "vp_cal_ev_020",
+      "calendarId": "vp_calendar",
+      "summary": "Reading",
+      "start": "2030-04-06T13:00:00",
+      "end": "2030-04-06T15:00:00"
+    },
+    "vp_cal_ev_021": {
+      "id": "vp_cal_ev_021",
+      "calendarId": "vp_calendar",
+      "summary": "Conference",
+      "start": "2030-02-05",
+      "end": "2030-02-05"
+    },
+    "vp_cal_ev_022": {
+      "id": "vp_cal_ev_022",
+      "calendarId": "vp_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-02-26T18:00:00",
+      "end": "2030-02-26T20:00:00"
+    },
+    "vp_cal_ev_023": {
+      "id": "vp_cal_ev_023",
+      "calendarId": "vp_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-28T08:00:00",
+      "end": "2030-04-28T09:00:00"
+    },
+    "vp_cal_ev_024": {
+      "id": "vp_cal_ev_024",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Gym",
+      "start": "2030-02-02T12:00:00",
+      "end": "2030-02-02T13:30:00"
+    },
+    "vp_cal_ev_025": {
+      "id": "vp_cal_ev_025",
+      "creatorId": "vp",
+      "calendarId": "vp_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-02-28T15:00:00",
+      "end": "2030-02-28T16:00:00"
+    },
+    "partner_cal_ev_001": {
+      "id": "partner_cal_ev_001",
+      "calendarId": "partner_calendar",
+      "summary": "Daily Focus Block",
+      "start": "2030-02-01T08:30:00",
+      "end": "2030-02-01T10:00:00",
+      "recurrence": "weekdays"
+    },
+    "partner_cal_ev_002": {
+      "id": "partner_cal_ev_002",
+      "calendarId": "partner_calendar",
+      "summary": "Weekly Personal Errands",
+      "start": "2030-02-03T17:00:00",
+      "end": "2030-02-03T18:30:00",
+      "recurrence": "weekly",
+      "visibility": "private"
+    },
+    "partner_cal_ev_003": {
+      "id": "partner_cal_ev_003",
+      "calendarId": "partner_calendar",
+      "summary": "Training Course",
+      "start": "2030-03-17",
+      "end": "2030-03-17"
+    },
+    "partner_cal_ev_004": {
+      "id": "partner_cal_ev_004",
+      "calendarId": "partner_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-04-12T09:00:00",
+      "end": "2030-04-12T11:00:00"
+    },
+    "partner_cal_ev_005": {
+      "id": "partner_cal_ev_005",
+      "calendarId": "partner_calendar",
+      "summary": "Shopping",
+      "start": "2030-04-23T07:00:00",
+      "end": "2030-04-23T08:30:00"
+    },
+    "partner_cal_ev_006": {
+      "id": "partner_cal_ev_006",
+      "calendarId": "partner_calendar",
+      "summary": "Sick Day",
+      "start": "2030-03-25",
+      "end": "2030-03-25"
+    },
+    "partner_cal_ev_007": {
+      "id": "partner_cal_ev_007",
+      "calendarId": "partner_calendar",
+      "summary": "Sick Day",
+      "start": "2030-03-23",
+      "end": "2030-03-23"
+    },
+    "partner_cal_ev_008": {
+      "id": "partner_cal_ev_008",
+      "creatorId": "partner",
+      "calendarId": "partner_calendar",
+      "summary": "Lunch Break",
+      "start": "2030-03-18T14:00:00",
+      "end": "2030-03-18T15:00:00"
+    },
+    "partner_cal_ev_009": {
+      "id": "partner_cal_ev_009",
+      "calendarId": "partner_calendar",
+      "summary": "Project Work",
+      "start": "2030-03-06T18:00:00",
+      "end": "2030-03-06T18:30:00"
+    },
+    "partner_cal_ev_010": {
+      "id": "partner_cal_ev_010",
+      "calendarId": "partner_calendar",
+      "summary": "Online Course",
+      "start": "2030-03-04T07:00:00",
+      "end": "2030-03-04T07:30:00"
+    },
+    "partner_cal_ev_011": {
+      "id": "partner_cal_ev_011",
+      "creatorId": "partner",
+      "calendarId": "partner_calendar",
+      "summary": "Doctor Visit",
+      "start": "2030-03-05T19:00:00",
+      "end": "2030-03-05T20:30:00"
+    },
+    "partner_cal_ev_012": {
+      "id": "partner_cal_ev_012",
+      "calendarId": "partner_calendar",
+      "summary": "Conference",
+      "start": "2030-03-01",
+      "end": "2030-03-01"
+    },
+    "partner_cal_ev_013": {
+      "id": "partner_cal_ev_013",
+      "creatorId": "partner",
+      "calendarId": "partner_calendar",
+      "summary": "Project Work",
+      "start": "2030-04-20T07:00:00",
+      "end": "2030-04-20T09:00:00"
+    },
+    "partner_cal_ev_014": {
+      "id": "partner_cal_ev_014",
+      "calendarId": "partner_calendar",
+      "summary": "Project Work",
+      "start": "2030-02-13T08:00:00",
+      "end": "2030-02-13T09:30:00"
+    },
+    "partner_cal_ev_015": {
+      "id": "partner_cal_ev_015",
+      "calendarId": "partner_calendar",
+      "summary": "Training Course",
+      "start": "2030-02-13",
+      "end": "2030-02-13"
+    },
+    "partner_cal_ev_016": {
+      "id": "partner_cal_ev_016",
+      "calendarId": "partner_calendar",
+      "summary": "Coffee Meeting",
+      "start": "2030-04-02T11:00:00",
+      "end": "2030-04-02T12:30:00"
+    },
+    "partner_cal_ev_017": {
+      "id": "partner_cal_ev_017",
+      "creatorId": "partner",
+      "calendarId": "partner_calendar",
+      "summary": "Reading",
+      "start": "2030-03-06T18:00:00",
+      "end": "2030-03-06T18:30:00"
+    },
+    "partner_cal_ev_018": {
+      "id": "partner_cal_ev_018",
+      "calendarId": "partner_calendar",
+      "summary": "Family Gathering",
+      "start": "2030-02-25",
+      "end": "2030-02-25"
+    },
+    "partner_cal_ev_019": {
+      "id": "partner_cal_ev_019",
+      "creatorId": "partner",
+      "calendarId": "partner_calendar",
+      "summary": "Side Project Coding",
+      "start": "2030-03-15T08:00:00",
+      "end": "2030-03-15T08:30:00"
+    },
+    "partner_cal_ev_020": {
+      "id": "partner_cal_ev_020",
+      "calendarId": "partner_calendar",
+      "summary": "Sick Day",
+      "start": "2030-03-16",
+      "end": "2030-03-16"
+    }
+  }
+}

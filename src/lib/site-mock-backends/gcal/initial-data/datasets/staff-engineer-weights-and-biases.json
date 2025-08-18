@@ -1,0 +1,988 @@
+{
+  "user": {
+    "email": "jordan.lee@wandb.com",
+    "displayName": "Jordan Lee"
+  },
+  "users": {
+    "manager": {
+      "id": "manager",
+      "email": "amy.hughes@wandb.com",
+      "displayName": "Amy Hughes"
+    },
+    "teammate": {
+      "id": "teammate",
+      "email": "joel.kim@wandb.com",
+      "displayName": "Joel Kim"
+    },
+    "self": {
+      "id": "self",
+      "email": "jordan.lee@wandb.com",
+      "displayName": "Jordan Lee"
+    }
+  },
+  "calendars": {
+    "work": {
+      "id": "work",
+      "summary": "Weights & Biases Engineering",
+      "backgroundColor": "blueberry",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "oncall": {
+      "id": "oncall",
+      "summary": "Engineering On‑call",
+      "backgroundColor": "graphite",
+      "defaultReminders": [
+        {
+          "method": "email",
+          "minutes": 1440
+        }
+      ]
+    },
+    "primary": {
+      "id": "primary",
+      "summary": "Jordan Lee",
+      "backgroundColor": "tomato",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "holidays": {
+      "id": "holidays",
+      "summary": "Holidays in United States",
+      "backgroundColor": "tangerine",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    },
+    "birthdays": {
+      "id": "birthdays",
+      "summary": "Birthdays",
+      "backgroundColor": "banana",
+      "defaultReminders": [],
+      "accessRole": "reader"
+    },
+    "manager_calendar": {
+      "id": "manager_calendar",
+      "summary": "Amy Hughes",
+      "backgroundColor": "lavender",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    },
+    "teammate_calendar": {
+      "id": "teammate_calendar",
+      "summary": "Joel Kim",
+      "backgroundColor": "grape",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ]
+    }
+  },
+  "events": {
+    "prim-daily-gym": {
+      "id": "prim-daily-gym",
+      "calendarId": "primary",
+      "summary": "Morning Workout",
+      "start": "2030-03-01T07:00:00",
+      "end": "2030-03-01T08:00:00",
+      "recurrence": "weekdays",
+      "transparency": "transparent"
+    },
+    "prim-reading-time": {
+      "id": "prim-reading-time",
+      "calendarId": "primary",
+      "summary": "Evening Reading",
+      "start": "2030-03-01T22:00:00",
+      "end": "2030-03-01T22:30:00",
+      "recurrence": "daily"
+    },
+    "prim-dentist-20300321": {
+      "id": "prim-dentist-20300321",
+      "calendarId": "primary",
+      "summary": "Dentist Appointment",
+      "start": "2030-03-21T09:00:00",
+      "end": "2030-03-21T10:00:00",
+      "location": "123 Smile St."
+    },
+    "prim-friend-dinner-20300315": {
+      "id": "prim-friend-dinner-20300315",
+      "calendarId": "primary",
+      "summary": "Dinner with Joel",
+      "start": "2030-03-15T19:00:00",
+      "end": "2030-03-15T21:00:00",
+      "attendees": [
+        {
+          "email": "jordan.lee@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "joel.kim@wandb.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "status": "tentative"
+    },
+    "prim-concert-20300330": {
+      "id": "prim-concert-20300330",
+      "calendarId": "primary",
+      "summary": "Metric Concert",
+      "start": "2030-03-30T20:00:00",
+      "end": "2030-03-30T23:00:00",
+      "location": "The Masonic, SF"
+    },
+    "prim-project-deadline-20300325": {
+      "id": "prim-project-deadline-20300325",
+      "calendarId": "primary",
+      "summary": "Project Alpha Delivery",
+      "start": "2030-03-25",
+      "end": "2030-03-25",
+      "visibility": "private"
+    },
+    "prim-grocery-run-20300316": {
+      "id": "prim-grocery-run-20300316",
+      "calendarId": "primary",
+      "summary": "Grocery Run",
+      "start": "2030-03-16T10:00:00",
+      "end": "2030-03-16T11:00:00"
+    },
+    "prim-laundry-20300317": {
+      "id": "prim-laundry-20300317",
+      "calendarId": "primary",
+      "summary": "Laundry",
+      "start": "2030-03-17T09:00:00",
+      "end": "2030-03-17T11:00:00"
+    },
+    "prim-passport-renewal-20300319": {
+      "id": "prim-passport-renewal-20300319",
+      "calendarId": "primary",
+      "summary": "Passport Renewal",
+      "start": "2030-03-19T13:00:00",
+      "end": "2030-03-19T14:00:00",
+      "location": "USPS Mission St."
+    },
+    "prim-mom-birthday-20300402": {
+      "id": "prim-mom-birthday-20300402",
+      "calendarId": "primary",
+      "summary": "Mom’s Birthday",
+      "start": "2030-04-02",
+      "end": "2030-04-02",
+      "transparency": "transparent"
+    },
+    "prim-hiking-plan-20300323": {
+      "id": "prim-hiking-plan-20300323",
+      "calendarId": "primary",
+      "summary": "Golden Gate Hike",
+      "start": "2030-03-23",
+      "end": "2030-03-23",
+      "visibility": "public",
+      "status": "tentative"
+    },
+    "prim-coffee-mentor-20300320": {
+      "id": "prim-coffee-mentor-20300320",
+      "calendarId": "primary",
+      "summary": "Coffee with Amy",
+      "start": "2030-03-20T08:00:00",
+      "end": "2030-03-20T08:45:00",
+      "attendees": [
+        {
+          "email": "amy.hughes@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        }
+      ],
+      "conferenceData": {
+        "entryPoints": [
+          {
+            "entryPointType": "video",
+            "uri": "https://meet.google.com/ment-1234"
+          }
+        ]
+      }
+    },
+    "prim-optometrist-20300322": {
+      "id": "prim-optometrist-20300322",
+      "calendarId": "primary",
+      "summary": "Optometrist Visit",
+      "start": "2030-03-22T15:00:00",
+      "end": "2030-03-22T16:00:00"
+    },
+    "prim-5k-race-20300331": {
+      "id": "prim-5k-race-20300331",
+      "calendarId": "primary",
+      "summary": "SF Spring 5K",
+      "start": "2030-03-31T07:30:00",
+      "end": "2030-03-31T09:30:00",
+      "visibility": "public"
+    },
+    "prim-movie-night-20300329": {
+      "id": "prim-movie-night-20300329",
+      "calendarId": "primary",
+      "summary": "Movie Night",
+      "start": "2030-03-29T20:00:00",
+      "end": "2030-03-29T23:00:00",
+      "attendees": [
+        {
+          "email": "jordan.lee@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "joel.kim@wandb.com",
+          "responseStatus": "declined"
+        }
+      ],
+      "status": "cancelled"
+    },
+    "prim-code-retreat-20300224": {
+      "id": "prim-code-retreat-20300224",
+      "calendarId": "primary",
+      "summary": "Code‑Retreat (Past)",
+      "start": "2030-02-24T09:00:00",
+      "end": "2030-02-24T17:00:00"
+    },
+    "prim-bike-maint-20300318": {
+      "id": "prim-bike-maint-20300318",
+      "calendarId": "primary",
+      "summary": "Bike Maintenance",
+      "start": "2030-03-18T11:00:00",
+      "end": "2030-03-18T12:00:00"
+    },
+    "prim-language-class-20300326": {
+      "id": "prim-language-class-20300326",
+      "calendarId": "primary",
+      "summary": "Spanish Class",
+      "start": "2030-03-26T18:00:00",
+      "end": "2030-03-26T19:30:00"
+    },
+    "prim-volunteer-20300327": {
+      "id": "prim-volunteer-20300327",
+      "calendarId": "primary",
+      "summary": "Food Bank Volunteering",
+      "start": "2030-03-27T09:00:00",
+      "end": "2030-03-27T12:00:00",
+      "location": "SF-Marin Food Bank"
+    },
+    "prim-hawaii-trip-20300410": {
+      "id": "prim-hawaii-trip-20300410",
+      "calendarId": "primary",
+      "summary": "Vacation – Hawaii",
+      "start": "2030-04-10",
+      "end": "2030-04-20",
+      "description": "Time off in Maui"
+    },
+    "work-standup": {
+      "id": "work-standup",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Daily Stand‑up",
+      "start": "2030-03-14T09:30:00",
+      "end": "2030-03-14T09:45:00",
+      "recurrence": "weekdays"
+    },
+    "work-all-hands-20300314": {
+      "id": "work-all-hands-20300314",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Engineering All‑hands",
+      "start": "2030-03-14T16:00:00",
+      "end": "2030-03-14T17:00:00",
+      "attendees": [
+        {
+          "email": "jordan.lee@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "joel.kim@wandb.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "conferenceData": {
+        "entryPoints": [
+          {
+            "entryPointType": "video",
+            "uri": "https://meet.google.com/eng‑0000"
+          }
+        ]
+      }
+    },
+    "work-retro-20300315": {
+      "id": "work-retro-20300315",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Sprint Retro",
+      "start": "2030-03-15T10:00:00",
+      "end": "2030-03-15T11:00:00"
+    },
+    "work-sprint-plan-20300315": {
+      "id": "work-sprint-plan-20300315",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Sprint Planning",
+      "start": "2030-03-15T11:00:00",
+      "end": "2030-03-15T12:30:00"
+    },
+    "work-design-review-20300318": {
+      "id": "work-design-review-20300318",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Design Review – Model Insight",
+      "start": "2030-03-18T10:00:00",
+      "end": "2030-03-18T11:00:00",
+      "attendees": [
+        {
+          "email": "amy.hughes@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "joel.kim@wandb.com",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "jordan.lee@wandb.com",
+          "responseStatus": "accepted"
+        }
+      ],
+      "conferenceData": {
+        "entryPoints": [
+          {
+            "entryPointType": "video",
+            "uri": "https://meet.google.com/dr‑5678"
+          }
+        ]
+      }
+    },
+    "work-1-1-20300319": {
+      "id": "work-1-1-20300319",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "1:1 – Amy & Jordan",
+      "start": "2030-03-19T13:00:00",
+      "end": "2030-03-19T13:30:00",
+      "attendees": [
+        {
+          "email": "amy.hughes@wandb.com",
+          "responseStatus": "accepted",
+          "organizer": true
+        },
+        {
+          "email": "jordan.lee@wandb.com",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    "work-team-demo-20300321": {
+      "id": "work-team-demo-20300321",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Team Demo",
+      "start": "2030-03-21T15:00:00",
+      "end": "2030-03-21T16:00:00"
+    },
+    "work-customer-call-20300322": {
+      "id": "work-customer-call-20300322",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Customer Call – Alpha Corp",
+      "start": "2030-03-22T11:00:00",
+      "end": "2030-03-22T12:00:00",
+      "status": "tentative"
+    },
+    "work-onboarding-interview-20300320": {
+      "id": "work-onboarding-interview-20300320",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Candidate Interview",
+      "start": "2030-03-20T14:00:00",
+      "end": "2030-03-20T15:00:00"
+    },
+    "work-incident-review-20300326": {
+      "id": "work-incident-review-20300326",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Incident Review",
+      "start": "2030-03-26T10:30:00",
+      "end": "2030-03-26T11:30:00"
+    },
+    "work-mlops-sync-20300327": {
+      "id": "work-mlops-sync-20300327",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "MLOps Sync",
+      "start": "2030-03-27T09:30:00",
+      "end": "2030-03-27T10:00:00"
+    },
+    "work-hackathon-kickoff-20300328": {
+      "id": "work-hackathon-kickoff-20300328",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Hackathon Kick‑off",
+      "start": "2030-03-28T10:00:00",
+      "end": "2030-03-28T11:00:00",
+      "status": "tentative"
+    },
+    "work-leadership-sync-20300329": {
+      "id": "work-leadership-sync-20300329",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Leadership Sync",
+      "start": "2030-03-29T13:00:00",
+      "end": "2030-03-29T14:00:00"
+    },
+    "work-q2-roadmap-20300330": {
+      "id": "work-q2-roadmap-20300330",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Q2 Roadmap Review",
+      "start": "2030-03-30T11:00:00",
+      "end": "2030-03-30T12:30:00"
+    },
+    "work-infra-maint-20300324": {
+      "id": "work-infra-maint-20300324",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Infra Maintenance Window",
+      "start": "2030-03-24",
+      "end": "2030-03-24",
+      "status": "cancelled"
+    },
+    "work-postmortem-20300325": {
+      "id": "work-postmortem-20300325",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Post‑mortem",
+      "start": "2030-03-25T10:00:00",
+      "end": "2030-03-25T11:00:00"
+    },
+    "work-book-club-20300319": {
+      "id": "work-book-club-20300319",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Engineering Book‑club",
+      "start": "2030-03-19T11:00:00",
+      "end": "2030-03-19T12:00:00"
+    },
+    "work-design-sprint-20300401": {
+      "id": "work-design-sprint-20300401",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Design Sprint (Kick‑off)",
+      "start": "2030-04-01T09:00:00",
+      "end": "2030-04-01T17:00:00"
+    },
+    "work-hiring-panel-20300323": {
+      "id": "work-hiring-panel-20300323",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "Hiring Panel – Backend",
+      "start": "2030-03-23T14:00:00",
+      "end": "2030-03-23T15:30:00"
+    },
+    "work-arch-review-20300331": {
+      "id": "work-arch-review-20300331",
+      "creatorId": "manager",
+      "calendarId": "work",
+      "summary": "System Architecture Review",
+      "start": "2030-03-31T10:00:00",
+      "end": "2030-03-31T11:30:00"
+    },
+    "oncall-wk01-20300101": {
+      "id": "oncall-wk01-20300101",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 1",
+      "start": "2030-01-01",
+      "end": "2030-01-07"
+    },
+    "oncall-wk02-20300108": {
+      "id": "oncall-wk02-20300108",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 2",
+      "start": "2030-01-08",
+      "end": "2030-01-14"
+    },
+    "oncall-wk03-20300115": {
+      "id": "oncall-wk03-20300115",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 3",
+      "start": "2030-01-15",
+      "end": "2030-01-21"
+    },
+    "oncall-wk04-20300122": {
+      "id": "oncall-wk04-20300122",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 4",
+      "start": "2030-01-22",
+      "end": "2030-01-28"
+    },
+    "oncall-wk05-20300129": {
+      "id": "oncall-wk05-20300129",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 5",
+      "start": "2030-01-29",
+      "end": "2030-02-04"
+    },
+    "oncall-wk06-20300205": {
+      "id": "oncall-wk06-20300205",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 6",
+      "start": "2030-02-05",
+      "end": "2030-02-11"
+    },
+    "oncall-wk07-20300212": {
+      "id": "oncall-wk07-20300212",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 7",
+      "start": "2030-02-12",
+      "end": "2030-02-18"
+    },
+    "oncall-wk08-20300219": {
+      "id": "oncall-wk08-20300219",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 8",
+      "start": "2030-02-19",
+      "end": "2030-02-25"
+    },
+    "oncall-wk09-20300226": {
+      "id": "oncall-wk09-20300226",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 9",
+      "start": "2030-02-26",
+      "end": "2030-03-03"
+    },
+    "oncall-wk10-20300304": {
+      "id": "oncall-wk10-20300304",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 10",
+      "start": "2030-03-04",
+      "end": "2030-03-10"
+    },
+    "oncall-wk11-20300311": {
+      "id": "oncall-wk11-20300311",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 11",
+      "start": "2030-03-11",
+      "end": "2030-03-17"
+    },
+    "oncall-wk12-20300318": {
+      "id": "oncall-wk12-20300318",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 12",
+      "start": "2030-03-18",
+      "end": "2030-03-24"
+    },
+    "oncall-wk13-20300325": {
+      "id": "oncall-wk13-20300325",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 13",
+      "start": "2030-03-25",
+      "end": "2030-03-31"
+    },
+    "oncall-wk14-20300401": {
+      "id": "oncall-wk14-20300401",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 14",
+      "start": "2030-04-01",
+      "end": "2030-04-07"
+    },
+    "oncall-wk15-20300408": {
+      "id": "oncall-wk15-20300408",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 15",
+      "start": "2030-04-08",
+      "end": "2030-04-14"
+    },
+    "oncall-wk16-20300415": {
+      "id": "oncall-wk16-20300415",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 16",
+      "start": "2030-04-15",
+      "end": "2030-04-21"
+    },
+    "oncall-wk17-20300422": {
+      "id": "oncall-wk17-20300422",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 17",
+      "start": "2030-04-22",
+      "end": "2030-04-28"
+    },
+    "oncall-wk18-20300429": {
+      "id": "oncall-wk18-20300429",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 18",
+      "start": "2030-04-29",
+      "end": "2030-05-05"
+    },
+    "oncall-wk19-20300506": {
+      "id": "oncall-wk19-20300506",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 19",
+      "start": "2030-05-06",
+      "end": "2030-05-12"
+    },
+    "oncall-wk20-20300513": {
+      "id": "oncall-wk20-20300513",
+      "creatorId": "manager",
+      "calendarId": "oncall",
+      "summary": "On‑call Week 20",
+      "start": "2030-05-13",
+      "end": "2030-05-19"
+    },
+    "mgr-daily-run": {
+      "id": "mgr-daily-run",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Morning Run",
+      "start": "2030-03-01T06:00:00",
+      "end": "2030-03-01T06:30:00",
+      "recurrence": "daily"
+    },
+    "mgr-yoga-class-20300305": {
+      "id": "mgr-yoga-class-20300305",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Yoga Class",
+      "start": "2030-03-05T18:00:00",
+      "end": "2030-03-05T19:00:00"
+    },
+    "mgr-kids-soccer-20300309": {
+      "id": "mgr-kids-soccer-20300309",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Kids’ Soccer Game",
+      "start": "2030-03-09T09:00:00",
+      "end": "2030-03-09T11:00:00"
+    },
+    "mgr-flight-nyc-20300310": {
+      "id": "mgr-flight-nyc-20300310",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Flight to NYC",
+      "start": "2030-03-10T13:30:00",
+      "end": "2030-03-10T21:00:00"
+    },
+    "mgr-board-meeting-20300312": {
+      "id": "mgr-board-meeting-20300312",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Board Meeting",
+      "start": "2030-03-12T10:00:00",
+      "end": "2030-03-12T12:00:00"
+    },
+    "mgr-dentist-20300313": {
+      "id": "mgr-dentist-20300313",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Dentist",
+      "start": "2030-03-13T15:00:00",
+      "end": "2030-03-13T16:00:00"
+    },
+    "mgr-parents-anniversary-20300318": {
+      "id": "mgr-parents-anniversary-20300318",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Parents’ Anniversary",
+      "start": "2030-03-18",
+      "end": "2030-03-18"
+    },
+    "mgr-book-club-20300320": {
+      "id": "mgr-book-club-20300320",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Book Club",
+      "start": "2030-03-20T19:00:00",
+      "end": "2030-03-20T21:00:00"
+    },
+    "mgr-gym-session-20300322": {
+      "id": "mgr-gym-session-20300322",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Gym Session",
+      "start": "2030-03-22T06:30:00",
+      "end": "2030-03-22T07:30:00"
+    },
+    "mgr-conference-20300325": {
+      "id": "mgr-conference-20300325",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Tech Leadership Conf.",
+      "start": "2030-03-25",
+      "end": "2030-03-27"
+    },
+    "mgr-lunch-networking-20300328": {
+      "id": "mgr-lunch-networking-20300328",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Networking Lunch",
+      "start": "2030-03-28T12:00:00",
+      "end": "2030-03-28T13:30:00"
+    },
+    "mgr-volunteer-day-20300329": {
+      "id": "mgr-volunteer-day-20300329",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Volunteer Day",
+      "start": "2030-03-29T09:00:00",
+      "end": "2030-03-29T17:00:00"
+    },
+    "mgr-annual-checkup-20300402": {
+      "id": "mgr-annual-checkup-20300402",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Annual Check‑up",
+      "start": "2030-04-02T09:00:00",
+      "end": "2030-04-02T10:00:00"
+    },
+    "mgr-family-dinner-20300403": {
+      "id": "mgr-family-dinner-20300403",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Family Dinner",
+      "start": "2030-04-03T18:30:00",
+      "end": "2030-04-03T21:00:00"
+    },
+    "mgr-gardening-time-20300406": {
+      "id": "mgr-gardening-time-20300406",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Gardening",
+      "start": "2030-04-06T08:00:00",
+      "end": "2030-04-06T11:00:00"
+    },
+    "mgr-yoga-retreat-20300410": {
+      "id": "mgr-yoga-retreat-20300410",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Yoga Retreat",
+      "start": "2030-04-10",
+      "end": "2030-04-12"
+    },
+    "mgr-road-trip-20300418": {
+      "id": "mgr-road-trip-20300418",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Pacific Coast Road‑trip",
+      "start": "2030-04-18",
+      "end": "2030-04-21"
+    },
+    "mgr-speech-20300424": {
+      "id": "mgr-speech-20300424",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Keynote Speech",
+      "start": "2030-04-24T14:00:00",
+      "end": "2030-04-24T15:30:00"
+    },
+    "mgr-therapy-20300426": {
+      "id": "mgr-therapy-20300426",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Therapy Session",
+      "start": "2030-04-26T10:00:00",
+      "end": "2030-04-26T11:00:00"
+    },
+    "mgr-cycling-20300428": {
+      "id": "mgr-cycling-20300428",
+      "creatorId": "manager",
+      "calendarId": "manager_calendar",
+      "summary": "Sunday Cycling",
+      "start": "2030-04-28T07:00:00",
+      "end": "2030-04-28T10:00:00"
+    },
+    "mate-daily-meditation": {
+      "id": "mate-daily-meditation",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Morning Meditation",
+      "start": "2030-03-01T06:30:00",
+      "end": "2030-03-01T07:00:00",
+      "recurrence": "daily"
+    },
+    "mate-climbing-gym-20300306": {
+      "id": "mate-climbing-gym-20300306",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Climbing Gym",
+      "start": "2030-03-06T18:00:00",
+      "end": "2030-03-06T20:00:00"
+    },
+    "mate-dog-vet-20300307": {
+      "id": "mate-dog-vet-20300307",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Dog Vet Visit",
+      "start": "2030-03-07T09:00:00",
+      "end": "2030-03-07T10:00:00"
+    },
+    "mate-hackathon-prep-20300310": {
+      "id": "mate-hackathon-prep-20300310",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Hackathon Prep",
+      "start": "2030-03-10T14:00:00",
+      "end": "2030-03-10T17:00:00"
+    },
+    "mate-surfing-20300311": {
+      "id": "mate-surfing-20300311",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Surfing",
+      "start": "2030-03-11T07:00:00",
+      "end": "2030-03-11T10:30:00"
+    },
+    "mate-podcast-recording-20300314": {
+      "id": "mate-podcast-recording-20300314",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Podcast Recording",
+      "start": "2030-03-14T18:00:00",
+      "end": "2030-03-14T20:00:00"
+    },
+    "mate-standup-comedy-20300315": {
+      "id": "mate-standup-comedy-20300315",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Stand‑up Comedy Set",
+      "start": "2030-03-15T21:00:00",
+      "end": "2030-03-15T22:00:00"
+    },
+    "mate-meetup-ai-20300318": {
+      "id": "mate-meetup-ai-20300318",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "SF AI Meetup",
+      "start": "2030-03-18T18:30:00",
+      "end": "2030-03-18T21:00:00"
+    },
+    "mate-physio-20300319": {
+      "id": "mate-physio-20300319",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Physio Session",
+      "start": "2030-03-19T08:00:00",
+      "end": "2030-03-19T08:45:00"
+    },
+    "mate-game-night-20300322": {
+      "id": "mate-game-night-20300322",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Board‑game Night",
+      "start": "2030-03-22T19:00:00",
+      "end": "2030-03-22T23:00:00"
+    },
+    "mate-yosemite-trip-20300323": {
+      "id": "mate-yosemite-trip-20300323",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Yosemite Trip",
+      "start": "2030-03-23",
+      "end": "2030-03-24"
+    },
+    "mate-friends-wedding-20300330": {
+      "id": "mate-friends-wedding-20300330",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Friend’s Wedding",
+      "start": "2030-03-30",
+      "end": "2030-03-30"
+    },
+    "mate-training-20300331": {
+      "id": "mate-training-20300331",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Marathon Training Run",
+      "start": "2030-03-31T06:00:00",
+      "end": "2030-03-31T08:00:00"
+    },
+    "mate-guitar-lesson-20300402": {
+      "id": "mate-guitar-lesson-20300402",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Guitar Lesson",
+      "start": "2030-04-02T17:00:00",
+      "end": "2030-04-02T18:00:00"
+    },
+    "mate-cooking-class-20300405": {
+      "id": "mate-cooking-class-20300405",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Cooking Class",
+      "start": "2030-04-05T18:00:00",
+      "end": "2030-04-05T20:30:00"
+    },
+    "mate-fire-drill-20300408": {
+      "id": "mate-fire-drill-20300408",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Building Fire Drill",
+      "start": "2030-04-08T10:00:00",
+      "end": "2030-04-08T11:00:00"
+    },
+    "mate-phd-defense-20300410": {
+      "id": "mate-phd-defense-20300410",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Friend’s PhD Defense",
+      "start": "2030-04-10T09:00:00",
+      "end": "2030-04-10T12:00:00"
+    },
+    "mate-snowboarding-20300412": {
+      "id": "mate-snowboarding-20300412",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Snowboarding",
+      "start": "2030-04-12T08:00:00",
+      "end": "2030-04-12T17:00:00"
+    },
+    "mate-gymnastics-show-20300414": {
+      "id": "mate-gymnastics-show-20300414",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Niece’s Gymnastics Show",
+      "start": "2030-04-14T14:00:00",
+      "end": "2030-04-14T16:00:00"
+    },
+    "mate-relax-day-20300418": {
+      "id": "mate-relax-day-20300418",
+      "creatorId": "teammate",
+      "calendarId": "teammate_calendar",
+      "summary": "Relax Day",
+      "start": "2030-04-18",
+      "end": "2030-04-18",
+      "status": "tentative"
+    }
+  }
+}

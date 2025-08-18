@@ -1,2 +1,2 @@
-export const SITES = [`gmail`] as const;
+export const SITES = [`gmail`, `gcal`] as const;
 export type Site = (typeof SITES)[number];
